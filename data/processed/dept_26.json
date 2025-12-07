@@ -1,0 +1,937 @@
+{
+  "26001": {
+    "title": "General and inorganic chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Describe the structure of the periodic table and state atomic symbols, names, electron configurations and magnetic conditions for the elements.",
+      "Draw up molecular orbital diagrams and state the electron configuration, magnetic properties and bond order of diatomic molecules.",
+      "Describe the type of chemical bonds and write up Lewis structures and resonance forms for simple molecules.",
+      "Describe the geometry of molecules using the VSEPR model.",
+      "Define the hybridization of central atoms with valence bond theory.",
+      "Rationalize physical and chemical properties such as bond strength, reactivity and stoichiometry of binary compounds based on the elements' location in the periodic table.",
+      "Name chemical compounds and write up balanced reaction schemes.",
+      "Use standard reduction potentials and thermodynamic tools (e.g., Frost diagram) to categorize the chemistry of the elements.",
+      "Describe the chemistry of the most important elements in their most common oxidation states and the most important industrial inorganic chemical processes.",
+      "Apply crystal field theory to describe the geometry and electronic structure of coordination compounds"
+    ],
+    "content": "Atomic theory. The Periodic Table. Periodic properties. Chemical bonding. Molecular geometry. Production and reactivity of elements and their compounds."
+  },
+  "26002": {
+    "title": "Chemical Synthesis",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Assemble synthetic apparatus using standard laboratory glassware",
+      "Carry out simple organic and inorganic syntheses in 1 to 3 reaction steps",
+      "Perform work-up of a reaction by basic chemical manipulations on a laboratory scale",
+      "Write experimental records in a laboratory journal in a way that will allow the experiment to be repeated",
+      "Identify products by qualitative, spectroscopic (IR) and physical (melting point, boiling point, optical rotation) methods",
+      "Use gas chromatography, gravimetric analysis and titration for determination of purity",
+      "Use databases to access safety records for chemical compounds",
+      "Work safely in the chemical laboratory"
+    ],
+    "content": "Synthesis of organic and inorganic compounds. Simple synthetic techniques for separation and purification of compounds, e.g. distillation, filtration, recrystallization, drying, and filtration. Analysis by spectroscopic (IR) and chromatographic (GC) methods. Notebook writing and safety in the laboratory including application of handbooks, databases, and workplace instructions."
+  },
+  "26008": {
+    "title": "Exercises in Inorganic Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Relate experiments to the aqueous chemistry of selected main group elements.",
+      "Relate experiments to the aqueous chemistry of selected transition metal elements.",
+      "Balance chemical equations.",
+      "Perform a chemical analysis according to a given procedure.",
+      "Identify simple inorganic compounds.",
+      "Apply basical principles for separation in analytical chemistry.",
+      "Apply safety instuctions for common inorganic reagents.",
+      "Perform good laboratory practice."
+    ],
+    "content": "Perform a selection of typical inorganic reactions at a small scale. Qualitative analysis of mixtures of compounds and identification of salts including poisonous and hazardous chemicals. Writing up reaction schemes for observed reactions. Evaluation of safety and training in handling chemical waste."
+  },
+  "26010": {
+    "title": "Introductory Project in Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Independently analyze chemical and chemical engineering issues and identify, define, and implement solutions in cooperation, utilizing both professional and personal competencies.",
+      "Conduct relevant and critical information searching and review to independently enhance their knowledge level concerning a chemical or chemical engineering issue.",
+      "Organize the collaboration within a project group consisting of students with diverse competencies.",
+      "Communicate chemical and chemical engineering information, theories, and results graphically, in writing, and orally, and present them to various groups of stakeholders.",
+      "Evaluate their own and others' developed solutions in light of established requirements, including potential sustainability criteria and unintended impacts.",
+      "Assess any unforeseen challenges in connection with the problem-solving of an engineering project.",
+      "Reflect on the professional and ethically correct use of AI in project work and report writing.",
+      "Gain the ability to navigate through each step of the scientific process, from formulating a scientific question to reaching a conclusion, specifically in the context of chemical and chemical engineering problems."
+    ],
+    "content": "The project content is chosen by the students (in groups of 3-6) from a catalog of suggested topics. Within the selected topic, the group must identify a relevant chemical or chemical engineering issue, which they seek to address through a literature search in databases and the selection of relevant literature, as well as through written and oral reporting. During the project period, there will be classroom teaching that includes an introduction to literature searching, the scientific process, the use of AI, and report writing."
+  },
+  "26020": {
+    "title": "Chemistry (Polytechnical Foundation)",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Discuss chemistry in the circularity of the elements (e.g. the carbon cycle and the nitrogen cycle)",
+      "Discuss the Periodic Table and periodic variations in physical and chemical properties",
+      "State the electronic and geometric structure of atoms and molecules",
+      "Define and use enthalpy, entropy, and free energy in relation to chemical reactions",
+      "State conservation laws and stoichiometry",
+      "Recognize and describe the most important types of organic compound classes",
+      "Calculate kinetics and activation energies and explain catalysis",
+      "Calculate equilibrium constants and composition at chemical equilibrium",
+      "Calculate pH in solutions of strong and weak acids and bases and Buffers",
+      "Calculate oxidation states and balance redox reactions"
+    ],
+    "content": "Atoms and the periodic system. The chemical bond and the structures of molecules and crystals. Ionic solids, metals, polymers and phase transitions. Classification of materials in terms of the chemical bonding modes. Gasses, liquids and solids. Energy, entropy and chemical reactions. Chemical equilibrium. Kinetics of reactions and catalysis. Redox reactions and electrochemistry. Osmosis. Acid/base equilibria. Introduction to inorganic and organic chemistry including the chemistry of life. Report on selected aspects the circulation of an element on earth to show that chemistry is related to modern technology and resource challenges of today. The report can e.g. treat aspects of the chemistry of the carbon cycle on earth. Using computational thinking to treat data."
+  },
+  "26050": {
+    "title": "Chemistry for life sciences",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "name simple covalent chemical compounds, salts, and coordination compounds, calculate concentrations of all compounds in an aqueous solution and account for the correlation between measurable properties (mass or volumes) and number of molecules",
+      "balance chemical and biochemical reaction equations and carry out simple stoichiometric calculations",
+      "write the electronic configuration of a given atom or ion and of simple molecules, and describe trends in the periodic system",
+      "write Lewis structures of ionic and covalent compounds, define the central atom hybridization using valence bond theory, determine 3D structures from VSEPR theory, and bond orders and magnetism from MO theory",
+      "determine oxidation numbers and demonstrate knowledge of (bio)chemical redox chemistry, describe the driving forces of chemical change, and identify enthalpically and entropically favourable reactions",
+      "show molecular understanding of solid, liquid and gas phases (gas law) as well as solutions and colligative properties and classify intermolecular interactions by strength",
+      "describe time courses of reactions, calculate reaction orders and activation energies, explain catalysis and apply Michaelis-Menten kinetics",
+      "describe chemical equilibria through equilibrium constants, calculate the pH of acids, bases and buffers in solutions and determine solubility and solubility product",
+      "describe the geometry and properties of (bio)chemical coordination compounds",
+      "describe different types of nuclear reactions, the energetics involved and the use of radionuclides in dating, diagnostics and treatment",
+      "describe and apply the principles behind central analytical techniques, such as mass spectrometry, spectroscopy, diffraction and titrations",
+      "identify substance classes and oxidation numbers in organic chemistry, alongside functional groups and their use in polymerization"
+    ],
+    "content": "Nomenclature. Balancing of chemical equations and basic stoichiometry. The periodic table of the elements with emphasis upon trends (atomic radius, ionic radius, ionization energy, electron affinity and electronegativity). Calculation of concentrations in aqueous solution, including acid-base, solubility, and complex-ion equilibria. Kinetics of reactions and catalysis in chemistry and biochemistry. Theory of chemical bonding and geometry, including Valence Bond (V.B.) and Molecular Orbital (M.O.) theory. Chemistry of selected elements. Driving forces and energetics of (bio)chemical reactions. Nuclear chemistry and its application, alongside other analytical methods."
+  },
+  "26124": {
+    "title": "Coordination Chemistry (Inorganic Chemistry 2)",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain the most important concepts of coordination chemistry and how they relate to other fields within chemistry.",
+      "Describe bonding in transition metal complexes with the aid of crystal field theory and ligand field (molecular orbital) theory",
+      "Explain the correlation between electronic structure and chemical properties.",
+      "Describe the thermodynamic aspects of complex formation based on stability constants",
+      "Describe the mechanisms for ligand substitution and electron transfer reactions",
+      "Describe some organometallic compounds, their bonding and chemistry.",
+      "Interpret and explain experimental observations on the structural, magnetic, spectral, thermodynamic, and kinetic properties of transition metal complexes.",
+      "Interpret structure, stability, and reactivity based on VSEPR models, d-electron configurations, and 18-electron rule.",
+      "Evaluate the usefulness of particular coordination complexes for stated purposes."
+    ],
+    "content": "The concepts of coordination chemistry are introduced, including nomenclature, hard-soft acid-bases, isomeri, crystal field theory, ligand field and molecular orbital theory. On this basis, the structural, thermodynamic, kinetic, spectral, and magnetic properties of transition metal compounds are explained. The chemistry of selected transition metals and the organometallic, catalytic and spectroscopic aspects of coordination chemistry are treated."
+  },
+  "26127": {
+    "title": "Experimental Inorganic Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "perform syntheses of inorganic compounds using literature and databases",
+      "Perform advanced syntheses of inorganic compounds",
+      "Handle air- and/or moisture-sensitive compounds",
+      "Plan and perform detailed characterizations of inorganic compounds using contemporary techniques, such as X‑ray diffraction, spectroscopy (NMR, EPR, UV-Vis, IR, luminescence), cyclic voltammetry, magnetometry, electrical conductivity, heat capacity, etc.",
+      "Evaluate purity of inorganic synthesis products",
+      "Work safely in the chemical laboratory",
+      "Carry out safety assessments in relation to inorganic synthesis",
+      "Write a detailed laboratory journal"
+    ],
+    "content": "Preparation, purification, and characterization of coordination compounds, organometallic compounds, and solid-state materials. Use of databases and primary literature to plan inorganic syntheses. Inorganic synthesis techniques including: handling of volatile substances, electrolysis, inert atmospheres and vacuum techniques, solid state reactions at elevated temperatures, syntheses under autogenous pressure. Employment of common characterization techniques used in inorganic chemistry, including e.g. spectroscopy (NMR, EPR, UV-Vis, IR, luminescence), electrochemistry, mass spectrometry, X-ray and electron diffraction, and thermodynamic measurements (magnetometry, electrical and thermal conductivity, heat capacity)."
+  },
+  "26128": {
+    "title": "Chemistry and applications of inorganic materials",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain the general production and recycling of metals",
+      "Account for the role of catalysts in key industrial processes",
+      "Discuss the structure of advanced inorganic materials in energy storage and conversion systems, such as batteries, fuel cells, and solar energy technologies.",
+      "Describe the impact of inorganic pollutants in the environment and potential remediation strategies in water purification and emission control",
+      "Account for the 12 principles of green chemistry",
+      "Calculate the E-factor to assess the sustainability of a chemical process",
+      "Apply fundamental inorganic theory in the analysis of industrial processes and environmental challenges",
+      "Work in teams and effectively communicate science and technology in a pitch format"
+    ],
+    "content": "The course explores the real-world applications of inorganic chemistry across industry, energy systems, and environmental science. Focusing on large-scale processes and emerging technologies, students will examine the chemistry behind industrial manufacturing, advanced materials, energy storage and conversion, and the role of inorganic compounds in the environment. The key topics include metal resources, catalysis, batteries, fuel cells, green chemistry principles, sustainability, water purification, and emission control. Through a blend of lectures, problem-solving sessions, and group work with case studies, students will gain the skills to apply inorganic chemistry principles to address global challenges and sustainable development."
+  },
+  "26130": {
+    "title": "Spectroscopic methods",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Describe the interaction between electromagnetic radiation and molecules",
+      "Explain in general terms the theoretical background for IR, Raman, Uv-vis and EPR spectroscopy",
+      "Have knowledge of other characterisation techniques used on inorganic materials and solid catalysts (NMR, ICP, TPX, XAS, XRD, Mass spectrometry, Mössbauer spectroscopy)",
+      "Suggest relevant experimental techniques to characterise specific materials and be able to describe the time scale, strengths and weaknesses of the methods",
+      "Use structural and electronic models for molecules, coordination compounds and solid materials",
+      "Explain the use of ex-situ, in-situ and operando spectroscopy on heterogeneous catalysts",
+      "Perform and report from physical chemistry experiments",
+      "Determine the symmetry of small molecules and use group theory to predict their spectroscopic properties"
+    ],
+    "content": "Absorption, diffraction and emission. Interaction between electromagnetic radiation and molecules and materials. Selection rules and intensities. Instrumentation. Overview of characterisation methods of solid materials. Literature studies and cases from main group chemistry, coordination chemistry, homogeneous and heterogeneous catalysts, industrial chemistry."
+  },
+  "26134": {
+    "title": "Advanced Inorganic Chemistry (Inorganic Chemistry 3)",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Account for the periodic trends in chemical and physical properties of the d-block elements and their compounds.",
+      "Describe in detail the electronic structure and its relation to the chemical structure and reactivity in classical, low-valent, and high-valent d-metal complexes.",
+      "Describe the chemical and physical properties of the lanthanides and actinides.",
+      "Discuss the concepts of ligand activation, redox-active ligands, and small molecule activation.",
+      "Account for the relevance of transition metal ion properties in homogeneous catalysis.",
+      "Account for the principles and applicability of the most common thermodynamic and spectroscopic characterization techniques in inorganic chemistry.",
+      "Critically assess scientific articles within the field of inorganic chemistry and transition metal-based homogeneous catalysis.",
+      "Present and discuss scientific results orally"
+    ],
+    "content": "The chemistry of the d- and f-elements is treated comprehensively with particular focus on periodic trends, reactivity, and characterization. This includes organometallic chemistry that lays the foundation for the homogeneous catalysis seen from the transition metal ion perspective. The course is largely based on discussion of scientific articles with a focus on critical assessment of published results."
+  },
+  "26171": {
+    "title": "General Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "name simple chemical compounds",
+      "balance chemical reaction equations",
+      "do simple stoichiometric calculations",
+      "describe systematic changes of chemical and physical properties in the periodic table of elements",
+      "write the electronic configuration of a given atom",
+      "write acid-base, saturation and complex equilibriums in an aqueous solution",
+      "write the Nernst equation for a electrochemical reaction",
+      "calculate concentrations of all compounds in an aqueous solution and describe the necessary approximations",
+      "calculate pH in solutions",
+      "calculate reaction enthalpy based on enthalpy of formation"
+    ],
+    "content": "Nomenclature of inorganic compounds, balancing of chemical equations and basic stoichiometry. The periodic table of the elements with emphasis upon regularities (atomic radius, ionic radius, ionization energy, electron affinity and electronegativity). Calculation of concentrations in aqueous solution, including acid-base, solubility, and complex-ion equilibria. Exo- and endothermal reactions. Enthalpy. Electrochemistry. Standard electrode potentials."
+  },
+  "26173": {
+    "title": "Inorganic Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Write equations for chemical reactions and balance them. Describe typical reactions for inorganic compounds.",
+      "Write electron configurations for simple molecules.",
+      "Write Lewis structures of ionic and covalent compounds.",
+      "Define crystal lattice energies using the Born-Haber cycle and calculate bond energies.",
+      "Describe the geometry of molecules using the VSEPR model and determine the polarity of the molecules.",
+      "Define the the central atom hybridisation using valence bond theory.",
+      "Define the unit cell in crystalline compounds.",
+      "Use standard reduction potentials to predict whether a chemical reaction is spontaneous.",
+      "Describe the aqueous chemistry of the most important elements in their most important oxidation steps.",
+      "Name coordination compounds and define their structure and geometry.",
+      "Describe important industrial inorganic processes.",
+      "Rationalise physical and chemical properties such as bond strength, reactivity and stoichiometry of binary compounds based on the position of the elements in the periodic table."
+    ],
+    "content": "Theory of chemical bonding, including V.B. and M.O. theory. Chemistry of main group elements and selected transition metals with emphasis upon trends based on their position in the periodic table."
+  },
+  "26174": {
+    "title": "Laboratory course for Bachelor of Engineering in food safety and quality",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain and apply good experimental practice and laboratory safety",
+      "Estimate samples and chemical reagents",
+      "Arrange experiments and perform the experiments carefully in the laboratory.",
+      "Perform volumetric titration using a classic glass burette.",
+      "Use statistical methods to evaluate results",
+      "Calculate own results with correct number of significant digits and relate results to food content",
+      "Perform quantitative analysis using spectrophotometry.",
+      "Show good laboratory behaviour",
+      "Perform simple chemical analysis according to a specific recipe.",
+      "Apply datasheets and simple formula for data handling"
+    ],
+    "content": "Laboratory practice and safety. Practical experiments related to food chemistry."
+  },
+  "26200": {
+    "title": "Physical Chemistry 1",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Describe the basic postulates of quantum mechanics.",
+      "Calculate the quantized energy levels for simple atomic systems, including the interpretation of atomic orbitals.",
+      "Describe chemical bonding in terms of molecular orbitals.",
+      "Calculate molecular orbitals using the Hückel theory.",
+      "Distinguish between properties of ideal and real gasses.",
+      "Describe the content of the 1., 2., and 3. laws of thermodynamics in a chemical context.",
+      "Describe the meaning of state functions: Internal energy, enthalpy, entropi, Helmholtz energy, and Gibbs energy.",
+      "Describe how the termodynamic functions depend on temperature and pressure/volume for pure substances.",
+      "Predict whether a reaction can take place from a thermodynamic point of view and determine the associated work.",
+      "Describe phase changes and phase equilibria of pure substances."
+    ],
+    "content": "Introduction to the quantum mechanical description of molecules, including the Schrödinger equation, the quantization of energy, chemical bonding and molecular orbitals. Chemical thermodynamics for pure substances. Specifically, the following issues are discussed: Properties of gases, the fundamental laws of thermodynamics, thermodynamic systems, state functions, reversible and irreversible processes, thermochemistry, phase diagrams of pure substances. Introduction to statistical thermodynamics."
+  },
+  "26211": {
+    "title": "Biophysics and biophysical chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Describe the meaning and use of internal energy, enthalpy, entropy, Gibbs free energy and chemical potential.",
+      "Solve problems using the principle of state functions.",
+      "Explain the thermodynamic basis for colligative properties especially osmotic pressure.",
+      "Solve problems related to chemical equilibrium and describe its dependency on temperature and pressure.",
+      "Describe intermolecular interactions, which are essential for protein structure and ligand binding.",
+      "Analyse the dynamics of ligand binding",
+      "Model enzyme reactions and identify rate limiting steps",
+      "Explain principles and applications of fluorescence spectroscopy",
+      "Apply fundamental optical spectroscopy within life science research",
+      "describe the electric potential of the cell membrane and its role for nerve signals"
+    ],
+    "content": "This course uses short e-lectures which can be found at DTU LEARN and it is expected that the students have watched relevant e-lectures before each session. The e-lectures provide a short introduction to the different topics and make reference to more detailed treatments in the book (or supplementary information on DTU LEARN). In class there will be a short introduction to the topic by the teacher, and the main activity will be group work and exercises in smaller groups and student presentations. The groups will also work with case-stories that analyses biochemical and biophysical data. The course covers three areas: thermodynamics, kinetics and biophysics. In thermodynamics, we will work with selected topics in Part 1 of the textbook. This includes the application of the functions enthalpy and free energy for the description of protein stability and ligand binding. In kinetics, we will work with part 2 of the textbook and introduce formal rate equations within life science. We will analyze experimental data from pharmacokinetics, enzyme kinetics and the dynamics of ligand-receptor interactions. In the last part - biophysics - we study interactions between light and biomolecules (spectroscopy and microscopy) as well as the formal description of electric potentials across cell membranes."
+  },
+  "26220": {
+    "title": "Physical chemistry 2",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Describe how the thermodynamic functions U, G, H, A and S depend on composition, temperature and pressure.",
+      "Describe deviations from ideality in terms of intermolecular interactions.",
+      "Predict the dependency of vapor pressure and partial pressures of mixtures depend on composition and temperarure.",
+      "Identify phases and phase equilibria in phase diagrams.",
+      "Calculate changes in phase and chemical equilibria on changes in composition, pressure and temperature.",
+      "Calculate the electrode potentials in galvanic cells.",
+      "Calculate thermodynamic standard values from experimental emf data.",
+      "Analyze simplified practical equilibrium systems.",
+      "Predict spotaneity and direction of a process.",
+      "Explain chamical rate expressions, incl, Michaelis-Menten mechanism, og calculate chemical reaction rates, reaction order and extent.",
+      "Discuss energy barriers for reactions and determine temperature dependence of chemical reaction rates."
+    ],
+    "content": "Mixtures,partial molar properties, activitites etc. Solutions incl. electrolytes. Phase equilibria, phase diagrams, colligative properties. Chemical equilibrium, temperature and pressure dependence. Electrochemistry, electrochemical potential, electrodes, redox potential. Reaction kinetics, rate expressions, reaction order, temperature and pressure dependence."
+  },
+  "26225": {
+    "title": "Quantitative Experiments and Modelling in Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain experimental observables at the molecular, nanometer, micrometer and macroscopic level.",
+      "Describe the fundamental principles of quantitative experimental techniques.",
+      "Operate advanced/specialized instruments.",
+      "Conduct a sequence of experiments.",
+      "Utilize physico-chemical models for data interpretation.",
+      "Perform analysis of data including curve-fitting and analysis of errors.",
+      "Derive key thermodynamic relations.",
+      "Prepare technical reports"
+    ],
+    "content": "Electro chemistry, structure determination of di-atomic molecules, behavior of real gases, critical micelle formation and self-organizing materials, surface tension/tensiometry, vapor-pressure."
+  },
+  "26231": {
+    "title": "Physical Chemistry 3",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Define transport coefficients to be used in the description of non-equilibrium phenomena in thermodynamic systems and apply them in calculations.",
+      "Explain the kinetic model of ideal gasses.",
+      "Apply the kinetic model to calculate transport coefficients for ideal gasses.",
+      "Apply chemical kinetics to perform calculations of the rate of simple and complex chemical reactions.",
+      "Explain the quantum mechanical background for the existence of spectra with well defined spectral lines.",
+      "Describe the interaction between electromagnetic fields and molecules.",
+      "Determine the structure and properties of molecules from spectroscopy.",
+      "Explain the background for MW, IR, UV, and NMR spectroscopy."
+    ],
+    "content": "Mass and charge transport, diffusion and electrolytic conductivity. The kinetic model of gases. Topics in reaction kinetics, including adsorption and heterogeneous catalysis. Introduction to the atomic-level description of chemical reactions. Interaction between electromagnetic radiation and molecules, quantization of molecular energy, the Schrödinger equation, spectroscopy with microwave (MW), infrared (IR) and ultraviolet (UV) radiation, Raman spectroscopy, nuclear magnetic (NMR)- and electron spin (ESR) resonans spectroscopy."
+  },
+  "26236": {
+    "title": "Statistical thermodynamics and reaction dynamics",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain the content of the basic axioms in statistical mechanics and the significance of ensembles.",
+      "Explain the connection between thermodynamic functions and the partition function.",
+      "Determine the partition function for simple systems that are described by quantum mechanics or by classical mechanics.",
+      "Determine the partition function for any system that is described by classical mechanics.",
+      "Explain the meaning of the entropy on the basis of an atomic description of thermodynamic systems.",
+      "Calculate thermodynamic functions for ideal gasses of monatomic and polyatomic molecules and the equilibrium constant for chemical equilibrium in the gas phase.",
+      "Explain the description of chemical elementary reactions on an atomic level.",
+      "Explain the background for and meaning of potential energy surfaces.",
+      "Calculate rate constants for bimolecular reactions based on the transition-state theory.",
+      "Calculate rate constants for unimolecular reactions at a given total energy and at a given temperature.",
+      "Explain the influence of the solvent, when a chemical reaction takes place in the condensed phase."
+    ],
+    "content": "Basic classical mechanics and quantum mechanics. The ensemble concept, partition functions and their application to the calculation of thermodynamic properties. The gas phase and calculation of equilibrium constants for chemical reactions. The crystalline state. Elementary chemical reactions. Atomic and molecular interactions, potential energy surfaces. Dynamics for uni- and bi- molecular reactions. Transition-state theory and calculation of rate constants for uni-(RRKM theory) and bi-molecular reactions. Interpretation of the activation energy. Theory for reactions in solution. Experimental techniques in the microscopic description of chemical reactions, including femtosecond chemistry."
+  },
+  "26241": {
+    "title": "Applied Pharmacokinetics and Pharmacodynamics",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Understand the pharmacokinetic concepts and the links between pharmacokinetics (PK), pharmacodynamics (PD) and physiological factors",
+      "Master calculations of pharmacokinetic and pharmacodynamic properties of drug candidates taking different types of formulations into account",
+      "Demonstrate an understanding of PK and PD both at the individual and population levels",
+      "Obtain knowledge on variability in patient populations",
+      "Obtain knowledge on PK/PD for biologics",
+      "Obtain knowledge on PK/PD in human physiological context",
+      "Obtain insight and hands-on experience with pharmacokinetic and pharmadynamic data analysis",
+      "Obtain experience with commercial modelling software for data analysis",
+      "Explain the basic principles and use behind different types of bioanalytical techniques"
+    ],
+    "content": "This course covers a range of topics relevant to both clinical settings and early drug development. In clinical settings, the course explores therapeutic regimens, dose-time-effect relationships, therapeutic drug monitoring (TDM), dose adjustments, managing missed doses, and dosing for special patient groups such as children and elderly patients. For early drug development, the course delves into PharmacoKinetics-PharmacoDynamics (PK-PD) relationships, effects at receptor and ion channel levels, and effect measurements like changes in biomarkers, endogenous hormones, or enzymes. Additionally, the course addresses many aspects of pharmacokinetic and pharmacodynamic variability, including population PK-PD modeling methods, simulation of PK-PD relationships, and analysis methods for PK/PD. Regulatory affairs and approval processes for PK/PD are also considered. Practical sessions include computer sessions for PK/PD modeling using commercial programs."
+  },
+  "26245": {
+    "title": "Applied computational chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Visualize molecular structures on the basis of crystallografic databases",
+      "Describe fundamental methods for calculation of molecular structure and dynamics",
+      "Apply these methods to the prediction of molecular conformations",
+      "Apply these methods to the calculation of molecular interactions",
+      "Describe reaction mechanisms in organic chemistry on a quantitative basis",
+      "Describe \"guest-host\" interactions between biomolecules on a quantitative basis",
+      "Apply relevant computer software",
+      "Demonstrate knowledge of computer based drug design and its role in modern drug development"
+    ],
+    "content": "Introduction to molecular modeling and visualization. Basic methods for the calculation of molecular struture and dynamics: Quantum chemistry, molecular mechanics and molecular dynamics. Applications: Conformational search, reaction mechanisms in organic chemistry, enzym-substrate interactions, spectroscopy, diffusion constants, radial distribution functions. A number of computer exercises illustrate applications within organic chemistry, biochemistry, and medicinal chemistry including drug design."
+  },
+  "26255": {
+    "title": "Molecular dynamics and machine  learning",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain the basic postulates and classify the different ensembles in statistical mechanics.",
+      "Select a stochastic variable with a given probability distribution using a uniform random number generator.",
+      "Explain the different steps in a molecular dynamics simulation program.",
+      "Explain and apply different numerical methods for integration of equations of motion.",
+      "Compute the time evolution of a hamonic and an anharmonic oscillator.",
+      "Determine the different relaxation times in the equations of motion for molecular dynamics simulations in the different ensembles.",
+      "Develop a molecular dynamics simulation program that can simulate a simple atomic systems.",
+      "Analyse simulation results and compute isothermal compressibility, pair-distribution function and time-correlation functions.",
+      "Explain the use of machine learning and its use in computational structural biology."
+    ],
+    "content": "Molecular dynamics simulation techniques (probability distributions, integration schemes, different thermodynamic ensembles, thermostats). Analysis of computer simulation results; e.g. pair distribution function, transport coefficients, time correlation functions. Working with simple machine learning tools for protein optimization. To support the learning and understanding of the theory given in the lectures, there will be hands-on exercises, where the participants will have the opportunity to modify existing programs and develop programs themselves."
+  },
+  "26261": {
+    "title": "Introduction to Quantum Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Account for the postulates and general principles of quantum mechanics",
+      "Account for the Schrödinger equation of the hydrogen atom and its solutions, including angular momentum",
+      "Account for electron spin, spin orbitals, and many-electron wave functions represented by Slater determinants",
+      "Solve the Schrödinger equation for atoms and molecules by applying the variational method",
+      "Account for term symbols of many-electron atoms",
+      "Explain properties of molecules based on molecular orbital descriptions",
+      "Apply qualitative molecular orbital descriptions, including Hückel pi-electron theory to interpret properties of molecules",
+      "Apply and judge ab initio quantum mechanical methods",
+      "Use modern quantum chemical programs to calculate and predict properties of molecules",
+      "Account for the limitations of the Hartree-Fock method"
+    ],
+    "content": "The postulates and general principles of quantum mechanics; wave functions, operators, Schrödinger equation, Heisenberg uncertainty principle. The hydrogen atom; angular momentum, atomic orbitals, electron spin, spin-orbit interaction, term symbols. The variational method and perturbation theory. Many-electron atoms; Slater determinants, Hartree-Fock method, term symbols. The chemical bond; Born-Oppenheimer approximation, one- and two-electron molecules, molecular orbitals (MO) described by linear combinations of atomic orbitals (LCAO), Hartree-Fock-Roothaan equations. Qualitative theory of chemical bonding; qualitative MO theory, Hückel method. Computational chemistry; basis sets, computer software, molecular properties. Introduction to post Hartree-Fock methods; Møller-Plesset perturbation theory (MP2). A small computational chemistry project will be carried out to gain practical experience with molecular modelling software on selected chemical problems."
+  },
+  "26263": {
+    "title": "Molecular electronic structure methods",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain the most important concepts of electronic structure theory",
+      "Describe and understand molecular orbital theory and Hartree-Fock Theory",
+      "Describe and understand ab initio correlation methods",
+      "Describe and understand density functional theory",
+      "Understand and optimize the use of basis functions",
+      "Understand and explore the calculation of molecular structures and properties, e.g. spectroscopic and reaction-type molecular properties",
+      "Evaluate the expected accuracy of methods and approximations applied to a given electronic problem",
+      "Design best possible calculation type and system choice for a problem of interest",
+      "Hands-on implementation of various types of calculations"
+    ],
+    "content": "1. Review of mathematical concepts: Linear algebra, matrices, vectors, eigenvalue problem, wave functions, Operators, Dirac notation, electron integrals, elements of second quantization 2. Hartree-Fock Theory, Basis functions 3. Density Functional Theory (DFT): Principles, Approaches and Methods 4. Configuration Interaction (CI) 5. Multi-reference/​Multi-configurational methods 6. (Møller-Plesset) Perturbation theory 7. Coupled-Cluster (CC) Theory 8. Multiscale/multilevel methods, e.g. QM/MM and QM/QM 9. Comparison of methods and requirements in relation to different types of problems: e.g., Geometry Optimizations, Binding Strengths, Solvent Effects, Transition States, Entropy and Gibb's Free Energy Calculations 10. How to compute molecular properties other than the energy 11. Excited states and spectroscopic calculations using different methods: Advantages and disadvantages 12. Hands-on implementation and application of different methods"
+  },
+  "26271": {
+    "title": "Physical Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "reproduce the 3 laws of thermodynamics and distinguish between intensive and extensive properties and between state functions and functions that depend on the path.",
+      "determine the compression factor of a real gas.",
+      "calculate energy transfer as heat and work and the change in internal energy, enthalpy, entropy, Gibbs and Helmholtz free energies for processes.",
+      "calculate standard reaction enthalpy, entropy, Gibbs free energy and equilibrium constants at different temperatures.",
+      "account for and apply equilibrium conditions and spontaneity requirements.",
+      "predict qualitatively the change in equilibrium by a change in pressure or temperature.",
+      "formulate the expression for the chemical potential for pure or mixture gasses, pure liquids and solid phases, and ions in solution, and use these in equilibrium calculations.",
+      "sketch and apply pT-, and pV-diagrams for pure substances and pV- and TS-diagrams for processes.",
+      "calculate the ionic strength and apply it for the determination of mean activity coefficients and equilibrium concentrations, using both models and experimental data.",
+      "derive the cell reaction for an electrochemical cell in which the electrode and electrolyte may be in direct contact and calculate the electromotive force."
+    ],
+    "content": "The laws of thermodynamics. Internal energy, enthalpy, work, heat, entropy, Gibbs free energy, and chemical potential. Phase equilibrium and chemical equilibrium. Activities of ions. Determination of thermodynamic equilibrium constants. Equilibrium electrochemistry."
+  },
+  "26280": {
+    "title": "Chemistry and Physics in CO2 Storage",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Understand the role of CO2 storage in the whole CCS chain and its importance to CO2 emission reduction.",
+      "Describe major CO2 storage options and the main mechanisms involved in each option.",
+      "Understand the fundamental physics and chemistry for CO2 storage, including thermodynamic properties and phase equilibrium, kinetic reactions, and multiphase flow.",
+      "Describe and quantify the phase equilibrium and thermodynamic properties in CO2 storage.",
+      "Understand the reservoir engineering basics needed for CO2 storage.",
+      "Understand the basics of geochemistry and describe major geochemical reactions in CO2 storage.",
+      "Identify and define the major process during CO2 storage.",
+      "Describe the governing equations underlying CO2 storage simulation.",
+      "Understand the numerical fundamentals underlying CO2 storage simulation.",
+      "Perform CO2 storage simulation and analyze the storage process in a quantitative manner."
+    ],
+    "content": "The course covers the thermodynamics and reactions between CO2 and other fluid and solid phases in the CO2 storage site, including thermodynamic models for various phase equilibria, modeling of essential thermophysical properties, and basic geochemistry. In the engineering aspect, it covers the basics of the storage reservoir, fluid and rock properties, and multiphase flow in porous media. Furthermore, it covers the numerical simulation of CO2 storage, including the governing equations, the numerical solution of the governing equations, and simulation analysis using a numerical simulator."
+  },
+  "26300": {
+    "title": "Analytical Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Perform quantitative chemical analysis",
+      "Explain the choice between possible analytical methods",
+      "Demonstrate good practice for record keeping in relation to laboratory work and Apply chemical safety instructions for the evaluation of laboratory safety",
+      "Perform statistical analysis on obtained data",
+      "Prepare a short report on analytical method and obtained results",
+      "Collaboration in small groups on carrying out quantitative analysis",
+      "Calculate pH in weak and strong acids and bases and mixtures thereof and utilize the solubility product, activity coefficients and the Debye-Hückel limiting law to calculate ion concentrations",
+      "Explain and perform equilibrium calculations for reactions in gas phase and aqueous solution",
+      "Describe and perform calculation for electrochemical cells applying the Nernst equation and the Faraday laws.",
+      "Describe for solid state compounds the atomic structure of the three cubic unit cells (coordinaiton number, number of formula units per cell, atomic/ionic radii) and calculate crystalographic parameters",
+      "Construct \"Born-Haber cycles\" for a chemical reaction and calculate an unknown quantity in the cycle",
+      "Calculate the conductivity of both weak and strong electrolytes in aqueous solutions"
+    ],
+    "content": "Laboratory Safety, titration and gravimetry, water analysis, statistics related to analytical chemistry. Basic report writing. Group work and presentation of results."
+  },
+  "26317": {
+    "title": "Instrumental Chemical Analysis",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Describe the principles of operation of the instruments, HPLC, GC, MS, AAS and ICP.",
+      "Describe the principle components of MS instruments.",
+      "From a list of molecules decide which instruments are well suited for identification and analysis of these molecules.",
+      "Identify the type of samples that may be applied to specific instruments.",
+      "List the advantages and drawbacks of the analytical protocols (LC, GC, MS and biosensors).",
+      "Propose a method of sample preparation that is required for the analytical method .",
+      "Describe the basic principles of separation on columns for HPLC.",
+      "Describe the basic principles of separation by Size Exclusion Chromatography (SEC) and how different detector combinations and calibrations can be applied for polymer analysis.",
+      "Give basic insight in validation and quality assurance."
+    ],
+    "content": "Virtually every chemist and biochemist works with various analytical methods that are applied to production, quality control and research. Many important decisions in society are executed on the basis of results of chemical analysis. Examples comprise additives to food products, drinking water, waste water, quality of pharmaceuticals, nutrients and forensics. Process control constitute another areas of research, where chemical analysis and biochemical analysis are important. A wide variety of technologies are treated at the course, such as sample preparation, spectrometric technologies and automatic technologies. A introduction is given to chromatography comprising gas chromatography (GC) and high performance liquid chromatography (HPLC). The separation technologies are hyphenated with detectors, such as mass spectrometers, photo multipliers (diode array), electrodes and light scattering. Measurements by other spectrometric methods and analysis by biosensors also has widespread application. Inorganic chemistry: Electroanalysis (ISE, coulometry, stripping analysis) Optical methods (spectrometry. turbidimetry, AAS and ICP-AES). Automatic methods. Organic chemistry: Methods for the separation and characterization of organic molecules including characterization of polymers. Also LC-MS and ICP-MS."
+  },
+  "26325": {
+    "title": "Chromatographic (HPLC) Purification of Biological Macromolecules",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain the chromatographic principles and the basic theory of ion exchange, hydrophobic interaction and affinity chromatography",
+      "Explain the chromatographic principles and the basic theory of gel filtration and expanded bed adsorption",
+      "Explain chromatographic systems (HPLC, high performance liquid chromatography) overall design and construction",
+      "Account for the parameters; speed, separation ability, capacity and level of recovery, and the importance of the individual steps in a protein purification strategy",
+      "Outline strategies for the purification of proteins, including selection and combination the purification methods",
+      "Use of HPLC systems and handling of chromatographic columns",
+      "Outline the chemical and physical properties of common column materials",
+      "Know about other methods used in connection with protein purification such as SDS-PAGE, ultrafiltration and freeze drying"
+    ],
+    "content": "The chromatographic principles and basic theoretical background of ion-exchange, hydrophobic interaction and affinity chromatography, gel filtration and the expanded bed adsorption. Chromatographic systems design, including pumps and detector systems (HPLC, high performance liquid chromatography). Purification strategies and their optimization. Selection and combination of purification methods. Column materials chemical and physical properties. Packing of columns. A brief introduction to the authorities' approval of procedures for purification of protein-based drugs. Handling of proteins, as well as an introduction to other methods used in protein purification on a laboratory scale, for example, SDS-PAGE, ultrafiltration and freeze drying. The above is illustrated through experimental exercises / projects using HPLC equipment for purification of selected mainly recombinant proteins."
+  },
+  "26371": {
+    "title": "Inorganic Qualitative Analysis (Laboratory Exercises)",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Act responsibly in a laboratory",
+      "evaluate the hazards of chemicals",
+      "learn important parts of the Periodic table of the elements",
+      "balance chemical equations",
+      "write formulas, colours and reactivity of important ions in aqueous solution",
+      "perform chemical separations and simple identification reactions",
+      "know about the connection between chemical theory and practical laboratory work",
+      "know about soluble and insoluble salts",
+      "understand the chemistry of fireworks and the emission spectra of selected elements",
+      "recognize how chemical waste should be handled responsibly",
+      "know of the most dangerous inorganic chemicals"
+    ],
+    "content": "Perfoming a number of qualitative analyses on selected inorganic mixtures and identifications of salts containing a selection of elements from the Periodic Table of the elements, including some poisonous and dangerous compounds in semimicro scale. Evaluation of the relevant reactions. Assessment of risks and safe handling of chemical waste. Investigation of flame colours and assessment of the elements giving colours in firework."
+  },
+  "26374": {
+    "title": "Applications of Analytical Chemistry in Inorganic and Physical Chemistry, laboratory course",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain and perform good and safe experimental practice",
+      "Quantify samples and chemical regents",
+      "Plan and execute experiments timely in the laboratory and calculate results with the correct number of significant digits",
+      "Perform volumetric titration using a classic glass burette",
+      "Standardise a titrant with 0.3% precision",
+      "Account for the Kjeldahl-method for the determination of nitrogen content",
+      "Use automatic potentiometric titrations where the glass/reference electrode system is calibrated before use and determine instrument parameters",
+      "Perform quantitative analysis using spectrophotometry",
+      "Determine solubility of a heavy metal salt in water and a series of different aqueous salt solutions",
+      "Measure electronic conductivity and perform conductivity titration"
+    ],
+    "content": "Applications of analytical chemistry in inorganic and physical chemistry: laboratory experiments and theory. The quantitative analyses include and volumetric methods and instrumental methods. 8 exercises."
+  },
+  "26400": {
+    "title": "Organic Chemistry 1",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Name organic molecules based on IUPAC nomenclature, including E/Z and R/S stereoisomerism",
+      "Draw stereochemically unequivocal structures for organic molecules",
+      "Account for optical activity and the difference between enantiomers, diastereomers and meso compounds",
+      "DIfferentiate between SN1/SN2 and E1/E2 reactions",
+      "Draw resonance forms for cations and anions",
+      "Predict reactivity of organic molecules based on structure, resonance and inductive effects",
+      "Draw reaction mechanisms for simple, polar reactions",
+      "Suggest syntheses in one or more steps of simple, organic molecules",
+      "Design simple reactions with common functional groups",
+      "Apply inorganic reagents for oxidation, reduction and substitution in synthetic planning",
+      "Account for structure and reactivity of carbohydrates, amino acids, lipids and nucleic acids"
+    ],
+    "content": "The bonding and stereochemistry of carbon. Preparation, reactivity and properties of simple organic compounds are treated according to functional groups (alkanes, alkenes, alkynes, alcohols and phenols, ethers, aromatics, aldehydes, ketones, carboxylic acids and derivatives and amines). Simple reaction mechanisms. Reactive intermediates (carbocations, carbanions). Electron structures and resonance theory. Structures and reactivity of carbohydrates, amino acids, nucleosides and lipids."
+  },
+  "26407": {
+    "title": "Practical Organic Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Perform multistep synthesis of organic compounds under aqueous and non-aqueous conditions.",
+      "Explain the theoretical chemistry related to the reactions performed.",
+      "Rationalise the choice of work-up procedures and purification methods for reactions performed.",
+      "Monitor the progress of reactions using TLC and use this analysis to optimise the conversion.",
+      "Purify compounds by column chromatography, recrystallisation and distillation.",
+      "Identify products and assess purity by qualitative (GC, TLC), spectroscopic (IR and NMR) and physical (melting point, boiling point, optical rotation) methods.",
+      "Work safely and independently in the laboratory.",
+      "Record experiments and observations correctly in a lab journal.",
+      "Access information about and evaluate of risk factors for the chemicals used and procedures performed.",
+      "Evaluate completed syntheses and propose modifications to optimise reactions."
+    ],
+    "content": "More advanced organic syntheses compared to 26003 Chemical Synthesis and 26474 Organic and Inorganic Synthesis. Multi-step syntheses including e.g. Grignard reactions, electrophilic aromatic substitution, oxidations, reactions with carbanions, reactions with carbonyl compounds, resolution, carbohydrate synthesis, diazo compounds."
+  },
+  "26411": {
+    "title": "Organic Chemistry 2",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Explain and predict reaction mechanisms in electrophilic addition to alkenes and alkynes.",
+      "Explain and predict reaction mechanisms by nucleophilic aliphatic and aromatic substitution reactions, including reactions with diazonium salts.",
+      "Explain and predict reaction mechanisms by elimination reactions, including transforming groups into good leaving groups.",
+      "Explain and predict the stereochemistry in organic reactions which involve formation of new stereocenters or geometric isomers.",
+      "Explain and predict results from rearrangement of carbocations and other reactive intermediates, including the Curtius rearrangement.",
+      "Explain and predict nucleophilic addition to carbonyl groups including acyl groups. Imin- and enamin-formation. Wittig reactions. Aldol and Claisen reactions. Malonic and Acetoacetic ester synthesis.",
+      "Explain and predict reaction mechanisms by conjugated addition reactions. Michael additions. Robinson Annulation.",
+      "Be able to analyse and design a synthetic reaction sequence based on a retrosynthetic analysis of a target molecule, and to write the corresponding synthesis in a reaction scheme.",
+      "Analyse halogenations which proceed by a radical mechanism.",
+      "Use IR-tables for identification of simple functional groups.",
+      "Analyse simple 1-H NMR spectra by means of chemical shifts and coupling patterns.",
+      "Apply the concepts to more comlex molecules such as terpenes and steroids."
+    ],
+    "content": "In this course the organic chemistry from 26400, Organic Chemistry 1, is expanded with special emphasis on the following: Design of multi-step syntheses based on retrosynthetic analysis. Conformational analysis in acyclic and cyclic systems. Synthesis and reactivity of alkenes - e.g. the Wittig reaction and hydroboration. Nucleophilic aliphatic substitution, including stereochemistry, is expanded. Nucleophilic aromatic substitution and reactions with arenediazonium salts will be introduced. Synthesis of carbon-carbon bonds using carbanion chemistry and conjugate addition. Rearrangements of carbocations and other reactive intermediates. Radicals as reactive intermediates. Terpenes and steroids: Conformations and the isoprene rule. Brief introduction to IR and 1-H NMR spectroscopy."
+  },
+  "26416": {
+    "title": "Laboratory Course in Organic Synthesis",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Chose a workup and purification procedure for a reaction",
+      "Reproduce an experimental procedure from the chemical literature",
+      "Write a lab journal on a research level",
+      "Plan a multistep synthesis",
+      "Work with several syntheses in parallel",
+      "Handle moisture and air sensitive reagents",
+      "Present synthetic work orally",
+      "Work with syntheses on a large (>20g) and small (<500mg) scale",
+      "Acquire information about and understand the safety hazards and potential risks for a given synthesis",
+      "Analyse synthetic products for purity and structure by NMR spectroscopy"
+    ],
+    "content": "Preparation of organic compounds by synthetic sequences of 1-5 steps. Basic techniques in synthetic organic chemistry (addition of compounds, temperature control, extraction, distillation, column chromatography, recrystallisation). Advanced techniques include working under inert atmosphere, at low temperatures and with sensitive reagents. Good laboratory practice (GLP)."
+  },
+  "26422": {
+    "title": "Biomolecular Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Name Nature's building blocks and their derivatives",
+      "Account for the three dimensional structure of peptides and proteins",
+      "Account for the importance of preparing different classes of biomolecules",
+      "Choose appropriate protection groups for monosaccharides and amino acids in relation to their use in synthesis",
+      "Design syntheses of lipids including appropriate methods and protection groups",
+      "Design syntheses of oligosaccharides",
+      "Design syntheses of peptides",
+      "Design solid phase syntheses of oligonucleotides",
+      "Draw reaction mechanisms for relevant reactions"
+    ],
+    "content": "Structure, function and nomenclature of the primary metabolites. Selective reactions with the functional groups in these molecules. Protecting groups and their applications in biomolecule synthesis. Coupling reactions including (automated) techniques by which nucleotides, monosaccharides and amino acids can be converted into oligonucleotides, oligosaccharides and peptides, respectively. Chemical properties of these products and their importance to biology and biological research. Reaction mechanisms for the reactions in the curriculum."
+  },
+  "26426": {
+    "title": "Introduction to Medicinal Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Demostrate familiarity with the drug development process",
+      "Know the types of biological targets (proteins, nucleic acids, carbohydrates and lipids) and the demands for drugs interacting with them",
+      "Understand the importance of screening and the difference between in vitro and in vivo assays, and demonstrate knowledge of biochemical assays and biophysical methods",
+      "Apply the principles for interactions between small molecules and biological macromolecules to predict binding interactions",
+      "Describe different analytical approaches to study and quantify binding interactions",
+      "Suggest structures of inhibitors, agonists and antagonists based on knowledge about natural substrates or ligands",
+      "Involve knowledge about pharmacokinetics in discussions of drug design",
+      "Apply SAR in evaluating leads",
+      "Demonstrate knowledge of the principles behind QSAR",
+      "Predict metabolites from the structure of drugs"
+    ],
+    "content": "The course will give an introduction to the following: Medicinal chemistry. Pharmacology. Pharmacokinetics. Drug targets. Drug design. Quantitative Structure-Activity Relationships (QSAR). The need for pharmaceutical development. Relevant drug types will be used to exemplify the subjects."
+  },
+  "26428": {
+    "title": "Spectroscopy of Organic Compounds",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Demonstrate knowledge of the principles behind the following analytical techniques: Mass spectrometry as well as IR-, NMR- and UV-spectroscopy",
+      "Combine and evaluate spectroscopic data obtained from the techniques listed above with respect to determining the structure of a given organic compound.",
+      "Determine double bond equivalents from the chemical formula and use the information in structural determination.",
+      "Demonstrate knowledge of the terms used within stereochemistry and isomerism and know which effect these may have on the different types of spectra.",
+      "Analyze EI-MS and ESI-MS spectra with respect to determination/​identification of the molecular mass, constituent formula and analysis of characteristic fragmentation patterns for organic compounds.",
+      "Analyze IR spectra based on knowledge of characteristic functional group frequencies in relation to the molecular structure.",
+      "Analyze UV spectra based on knowledge of the different electron transitions and be able to use the different empirical rules to determine the position of the absoption maxima from a given structure.",
+      "Analyze 1H and 13C NMR spectra and use information from basic 2D NMR experiments (1H-1H COSY and 1H-13C HSQC).",
+      "Demonstrate knowledge of the characteristic chemical shifts, homo- and heteronuclear coupling constants and decoupling used in an NMR-based structural determination.",
+      "Calculate 1H and 13C chemical shifts from tables and perform a first order spin-spin coupling-analysis.",
+      "Use the intensities in 1H and 13C NMR spectra and demonstrate knowledge of which effect the following have on signal intensities: Number of nuclei, NOE, relaxation times and exchange.",
+      "Demonstrate knowledge as to which influence exchange has on labile protons in 1H NMR."
+    ],
+    "content": "1H and 13C nuclear magnetic resonance spectroscopy (NMR): Use of chemical shifts, homo- and heteronuclear coupling constants, decoupling and basic 2D NMR experiments for NMR based structural elucidation. Mass spectrometry (MS): Diverse methods for ionization of organic molecules; determination of molecular weight and molecular formula; use of characteristic fragmentation patterns. Infrared spectroscopy (IR): Use of group frequencies for diverse functional groups in relation to the molecular structure. Ultraviolet spectroscopy (UV): The nature of electronic transitions; prediction of absorption frequencies of characteristic chromophores as an aid in structural analysis."
+  },
+  "26433": {
+    "title": "Organic Chemistry 3",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Demonstrate knowledge of Molecular Orbital Theory (MO Theory)",
+      "Describe chemical reactions in terms of MO Theory",
+      "Use of the \"hard/soft\" theory of acids/bases (electrophiles/​nucleophiles)",
+      "Demonstrate knowledge of the reactivity of carbonyl compounds",
+      "Use organometallic reagents (particularly Li, Mg and Cu reagents) in synthetic planning",
+      "Demonstrate knowledge of the role of stereoelectronic effects in elimination reactions",
+      "Use olefination reactions in synthetic planning",
+      "Describe in detail addition reactions to alkenes/alkynes",
+      "Demonstrate knowledge of pericyclic reactions, particularly the Diels-Alder reaction",
+      "Use enolates/enolate equivalents in synthetic planning",
+      "Plan organic syntheses based on the use of heteroatom reagents",
+      "Perform retrosynthetic analysis of organic compounds"
+    ],
+    "content": "Introduction to molecular structure and molecular orbital theory, as a general tool for the understanding of chemical reactions. Stereochemistry. Methods for formation of carbon-carbon bonds. Reactions of carbonyl compounds (carbanion/enolate chemistry, Michael addition). Addition, elimination, and substitution reactions. Introduction to retrosynthetic analysis and synthetic planning."
+  },
+  "26438": {
+    "title": "NMR Spectroscopy",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Demonstrate knowledge of which type of structural information may be gained from different 1D, 2D homo- and heteronuclear NMR experiments.",
+      "Demonstrate knowledge with respect to the fundamental theory behind some of the previously mentioned NMR techniques",
+      "Use the previous mentioned NMR experiments for structural analysis of organic compounds.",
+      "Analyze conformational and structural problems within organic and biological compund classes.",
+      "Demonstrate knowledge as to how different stereoisomers may give different spectra and how such spectra are evaluated.",
+      "Demonstrate knowledge of the terms T1 and T2 relaxation and understand how these values may be obtained from different NMR spectra and how they may effect the design of the 2D experiments.",
+      "Be able to extract spatial information from 1D- and 2D NOE spectra.",
+      "Demonstrate knowledge about the principles behind rotating frame and its applications within NMR spectroscopy.",
+      "Predict how a spectrum might look based on a given organic compound.",
+      "Demonstrate theoretical and practical experience with data processing of the individual NMR experiments."
+    ],
+    "content": "The course will cover an introduction to the different 1D and 2D homo- and heteronuclear NMR techniques with emphasis on what type of structural and functional information the different NMR experiments yield. This will include a description of the different NMR experiments. The analysis of different conformational and structural problems related to organic and biologically interesting compound classes will be covered."
+  },
+  "26444": {
+    "title": "Organic Chemistry 4",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Perform conformational analysis of cyclic and acyclic organic compounds",
+      "Give a detailed description of addition reactions of electrophilic alkenes",
+      "Demonstrate knowledge of diastereoselectivity in reactions of cyclic and acyclic substrates",
+      "Demonstrate knowledge of stereoelectronic effects in fragmentations and rearrangements",
+      "Propose methods to study organic chemical reactions",
+      "Use heterocyclic chemistry in synthetic planning",
+      "Demonstrate knowledge of the principles of asymmetric synthesis",
+      "Use reactions catalysed by transition metals",
+      "Plan organic syntheses based on the use of heteroatom reagents",
+      "Perform retrosynthetic analysis of complex organic molecules"
+    ],
+    "content": "Molecular structure and MO-theory: repetition and extension of concepts. Hard/soft acids and bases. Pericyclic reactions (Diels-Alder, sigmatropic rearrangements etc.). Reaction mechanism and physical organic chemistry. Retrosynthetic analysis. Heteroatom reagents (P, Si, S, Se, B). Heterocyclic chemistry. Organometallic chemistry and catalysis. Asymmetric synthesis. Total synthesis."
+  },
+  "26446": {
+    "title": "Advanced Medicinal Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Demonstrate familiarity with methods for analyzing metabolites and modulating oxidative metabolism; as well as recognize and predict reactive metabolites.",
+      "Suggest relevant use of stable and radioactive isotopes in drug development and diagnostics",
+      "Explain limitations and possibilities for radioactive labeling of molecules in drug discovery, diagnostics and treatment",
+      "Describe modern principles of prodrug design and apply them to suggest more selective strategies for treating different diseases",
+      "Apply knowledge of target classes to design a screening campaign, including assays and required techniques",
+      "Explain the principles behind the design of larger collections of screening compounds and assess the quality of hits and leads in different stages of a drug discovery pipeline",
+      "Describe and apply state-of-the-art and emerging strategies for peptide drug design and development",
+      "Explain the importance of target identification and validation in a drug discovery pipeline",
+      "Explain and apply concepts in targeted protein degradation"
+    ],
+    "content": "Lectures and discussions about topics within modern medicinal chemistry, including: Metabolic reactions, hotspots and use of isotopic labeling to study metabolites. Principles of radiochemistry and how radioactive isotopes can be used in medicinal chemistry, including drug development and for diagnostic imaging (PET, SPECT). Modern concepts for the design and synthesis of prodrugs will be discussed, including tissue-selective activation mechanisms (redox, light, enzymatic, acidic). Different strategies typically employed to design a successful assay will be outlined, and students will be able to suggest suitable screens for diverse target types (e.g. enzyme active site, protein-protein interaction) and target location (cytosolic or membrane-bound). The properties that make a molecule a good hit, lead, tool, and candidate will be discussed, with an emphasis on the fact that the quality of compounds in a screening library has a profound impact on the hits that can be identified and progressed through the drug discovery process. Strategies to identify and validate targets will be outlined. The importance of this crucial step in the drug discovery process will be discussed with recent examples from the literature. A series of next-generation therapeutics will be presented, including strategies for targeted protein degradation, photoactivatable drugs, carbohydrate-based therapeutics, and stapled peptides."
+  },
+  "26455": {
+    "title": "Organic Reaction Mechanisms and Supramolecular Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Classify typical elementary steps in homogeneous transition metal catalysis.",
+      "Draw and discuss reasonable energy profiles for reactions using reaction coordinates as well as explain the terms: turnover-limiting step, selectivity-determining step, and catalyst resting state.",
+      "Propose rate laws for stoichiometric and catalytic reactions.",
+      "Explain and interpret results from Hammett studies and kinetic isotope effects.",
+      "Propose experiments that support the intermediacy of radicals as well as the competency of specific molecules as intermediates.",
+      "Utilize stereochemical information to probe for different reaction mechanisms.",
+      "Explain the basic kinetic principles of resolution and asymmetric catalysis.",
+      "Evaluate the likeliness of a reaction mechanism when provided a collection of experimental data.",
+      "Demonstrate knowledge of non-covalent interactions and how they are used in the design of molecular receptors.",
+      "Apply the principles of self-assembly and templated synthesis towards the design of macrocycles, rotaxanes, catenanes and knots.",
+      "Describe experiments and interpret experimental data to characterise supramolecular systems, including determination of binding strength, stoichiometry and conformation.",
+      "Design adaptive and functional materials making use of stimuli-responsive supramolecular building blocks, non-covalent interactions and reversible covalent reactions."
+    ],
+    "content": "Introduction to homogeneous catalysis with transition metal complexes. Reaction coordinates, kinetics, linear free energy relationships, kinetic isotope effects, single-electron mechanisms, stereochemistry, resolution, and asymmetric catalysis. Non-covalent interactions, molecular receptors, mechanically-interlocked molecules, self-assembled and stimuli-responsive molecular systems, templated synthesis and binding isotherms."
+  },
+  "26471": {
+    "title": "Organic Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Name organic compounds using the IUPAC rules and determine structural formula based on systematic names and also on selected common names",
+      "Apply Lewis and Brøndsted acid/base concepts in organic chemistry",
+      "Describe the stereo chemistry of organic compounds and apply the nomenclatures R, S, E and Z",
+      "Explain optical activity of organic compounds and in connection with organic reactions",
+      "Name the functional groups of organic chemistry and predict their reactions",
+      "Identify the reaction types: addition, elimination, substitution and rearrangement as well as the reaction mechanismes: SN1, SN2, E1, and E2",
+      "Explain formation, stability and utilization of carbocations and carbanions",
+      "Explain the chemistry of organic compounds containing several functional groups including carbohydrates, amino acids, and lipids",
+      "Identify organic compounds on basis of their MS, IR, UV, and 1H-NMR spectra",
+      "Apply the concept resonance to predict reaction intermediates and products",
+      "Use curved arrows to explain reaction mechanismes and products",
+      "Propose syntheses and reagents for organic reactions occuring in several steps"
+    ],
+    "content": "The organic chemistry is taught with basis in modern mechanistic concepts. The students are trained in the IUPAC nomenclature. The functional groups in organic chemistry are treated systematically. The stereo chemistry is treated in detail. The students are introduced to the chemistry of carbocations and carbanions. Also introduced is the chemistry of carbohydrates, proteins and lipids. The methods MS, NMR and IR, are presented and the students are trained in using these methods in identification of organic compounds."
+  },
+  "26474": {
+    "title": "Organic and Inorganic Synthesis",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Assemble synthetic apparatus using standard laboratory glassware",
+      "Carry out simple organic and inorganic syntheses",
+      "Separate organic compounds using extraction and distillation",
+      "Perform purification of the synthetic products by crystallisation and/or distillation",
+      "Write experimental records in a laboratory notebook in a way that will allow the experiment to be reproduced",
+      "Analyse the synthetic products by qualitative, spectroscopic (IR, optical rotation) and physical methods (melting point, boiling point)",
+      "Use gas chromatography, gravimetric analysis and titration for determination of purity",
+      "Explain and understand the theory behind the reactions performed",
+      "Be familiar with practical work in the laboratory",
+      "Use Kemibrug for evaluation of risk factors for the compounds used",
+      "Work safely in the chemical laboratory"
+    ],
+    "content": "Synthesis of organic and inorganic compounds. Simple synthetic techniques are employed for separation and purification of the synthesised compound, e.g. distillation, filtration, recrystallisation, drying and extraction. Analysis and characterisation of the synthesised compounds by spectroscopic (IR) and chromatographic (GC) methods. Notebook writing. Safety in the laboratory, including familiarity with practical work."
+  },
+  "26510": {
+    "title": "Catalysis and Sustainable Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "describe the most important industrial catalytic processes and catalysts",
+      "describe the concepts of green and sustainable chemistry and use these to assess the sustainability of industrially catalyzed processes",
+      "describe catalytic processes at nano-, meso- and macro-levels",
+      "write a possible reaction mechanism for a catalyzed reaction and explain the electronic and steric factors which have influence on the reaction",
+      "prepare selected heterogeneous and homogeneous catalysts for fluegas cleaning and chemicals production",
+      "test selected heterogeneous and homogeneous catalysts and determine how the behavior is related to intrinsic and extrinsic properties of the catalysts",
+      "select possible physico-chemical techniques to characterize heterogeneous and homogeneous catalysts and use these to establish relationship between structure and catalytic performance",
+      "independently acquire knowledge about catalysis and catalysts from literature, and communicate this orally",
+      "perform group work and independently present the results of a project and thereby illustrate key experimental and theoretical aspects of catalysis and sustainability"
+    ],
+    "content": "Lectures, discussions in groups, and laboratory projects will combine to cover a broad range of subjects, e.g. main type catalysts and catalytic effects, preparation methods, reaction kinetics, process design, characterization techniques and structure and reactivity of model catalysts and industrial catalysts. Furthermore, a number of concepts of green and sustainable chemistry will be dealt with in relation to environmentally benign energy and chemicals production, e.g. multi-phase catalysis, life-cycle assessment and alternative reaction media. The practical projects in the course will to some extent be part of the research performed at the Department of Chemistry where the students are expected to search the relevant literature."
+  },
+  "26620": {
+    "title": "Chemistry and Innovation",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Generate ideas and implement an innovation project in a team setting.",
+      "Explain the concept of innovation, innovation process models and possible business models.",
+      "Use relevant development and project management tools.",
+      "Use relevant scientific literature and patent information in the innovation project.",
+      "Include relevant legislation/rules in the innovation project.",
+      "Illustrate project ideas and business potential in a brief oral presentation.",
+      "Compile a clear and informative poster describing the entire project.",
+      "Present ideas and reflect on issues in an oral dialogue with various stakeholders.",
+      "Apply an innovation process model in a innovation challenge of interest to an external company."
+    ],
+    "content": "In collaboration with a company a business case is developed. Focus is on the students own ideas, but they will work with inside-out/outside-in innovation, which means that the final idea which is pursued in the course may come from the company or from the students. The focus will be on applying a innovation process model, business model canvas and iterative customer based development of the business case. The course consists of lectures, reading material, group exercises and assignments and peer-reviews. A large part of the learning activities are group based and it thus crucial to participate in class."
+  },
+  "26800": {
+    "title": "General and Inorganic Chemistry (online)",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "define and apply basic chemical concepts, including matter, chemical formulas and reactions, stoichiometry, and nomenclature",
+      "describe the structure of atoms, including their protons, neutrons, electrons, atomic orbitals, and electron configurations",
+      "explain the organization of the periodic table, including the periodicity of the properties of elements and the underlying reasons for these trends",
+      "describe molecular bonding using molecular orbital and valence bond theories, and predict molecular geometry using VSEPR theory",
+      "calculate and interpret chemical equilibria using equilibrium constants and Le Chatelier’s principle",
+      "apply concepts of thermochemistry to calculate energy changes in chemical reactions and utilize thermodynamic principles to assess the spontaneity",
+      "explain the fundamentals of electrochemistry, including oxidation-reduction reactions, electrochemical cells, and cell potentials, and use Nernst equation to assess effects of reaction conditions on cell potentials",
+      "describe the chemistry of the most important elements in their most common oxidation states and the most important industrial inorganic chemical processes"
+    ],
+    "content": "This course provides an introduction to general and inorganic chemistry, focusing on the theoretical foundations essential for understanding chemical phenomena. Spanning basic chemical concepts to more complex topics, including atomic structure, the periodic table, periodicity, molecular bonding, chemical equilibria, thermochemistry, thermodynamics, and electrochemistry."
+  },
+  "26805": {
+    "title": "Exercises in chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Understand the basic principles for safe work with chemicals in the laboratory.",
+      "Balance chemical reactions.",
+      "Relate experimental observations to reaction schemes.",
+      "Plan chemical experiments.",
+      "Perform quantitative chemical analysis.",
+      "Demonstrate good practice for record-keeping.",
+      "Conduct data processing.",
+      "Present and discuss measurement results."
+    ],
+    "content": "Introduction to safety, good laboratory practices, risk assessments, chemical waste management, and technical and personal protective equipment. Lectures with theory. Group exercises with focus on balancing reaction equations. Experimental exercises followed by data processing. Presentation and discussion of experimental data"
+  },
+  "26932": {
+    "title": "Presentation and Discussion of Research in Organic Chemistry",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Present research project design orally, in a clear, concise manner",
+      "Present research project results orally, in a clear, concise manner",
+      "Be able to discuss one's own chemistry research at an international high level",
+      "Be able to discuss ongoing research at DTU Chemistry at an intermediary level",
+      "Demonstrate familiarity with state-of-the-art chemistry research",
+      "Demonstrate knowledge of synthetic techniques in chemistry research",
+      "Demonstrate knowledge of analytic techniques in chemistry research",
+      "Demonstrate familiarity with state-of-the-art research in chemical biology"
+    ],
+    "content": "Mandatory participation in group meetings, presentation of research project design and results. Discussion of state-of-the-art research in organic chemistry and related disciplines."
+  },
+  "26933": {
+    "title": "Problems in the Organic Chemistry of Natural Products",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Present research project design and results orally, in a clear, concise manner",
+      "Be able to discuss one's own chemistry research at an international high level",
+      "Be able to discuss ongoing research at DTU Chemistry at an intermediary level",
+      "Solve complex problems within synthesis of different classes of organic molecules",
+      "Assign the structure of natural and synthetic products from spectroscopic data",
+      "Suggest a realistic retrosynthetic analysis of complex organic molecules",
+      "Apply catalytic, reagent and substrate based stereocontrol in synthesis",
+      "Work individually and in teams with synthetic problems",
+      "Present solutions at meetings and partake in a discussion of the details",
+      "Apply the chemical literature as a basis for new solutions to synthetic problems",
+      "Integrate knowledge of reaction mechanisms in synthetic planning",
+      "Be proficient at acquiring and processing 1D and 2D NMR data"
+    ],
+    "content": "The students should devise solutions to various problems in organic chemistry working either alone or in groups. The problems will include the following: - retrosynthetic analysis of new organic molecules and natural products - structural determination of natural and synthetic products - stereoselective synthesis of complex molecules There will also be mandatory NMR training sessions."
+  },
+  "26944": {
+    "title": "Advanced NMR spectroscopy",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Demonstrate knowledge of which structural and functional information may be obtained from the different 1D, 2D and 3D homo- and heteronuclear NMR techniques.",
+      "Perform a theoretical presentation of different NMR experiments.",
+      "Analyze conformational, structural and functional problems within organic and biological compound classes using advanced NMR methods.",
+      "Demonstrate practical experience with acquisition of NMR experiments and knowledge of which parameters are important for the individual experiments.",
+      "Demonstrate theoretical and practical experience with data processing of the individual NMR experiments.",
+      "Present a NMR based structural or functional analysis of an organic compound both written and orally.",
+      "Predict which NMR experiments to use to solve a given structural or functional problem.",
+      "Extract spatial information from complicated 1D NOE and 2D NOESY spectra."
+    ],
+    "content": "The course will cover an introduction to the different 1D, 2D and 3D homo- and heteronuclear NMR techniques with emphasis on what type of structural information the different NMR experiments yield. This will include a theoretical and a practical description of the experiments, data acquisition and data processing routines. The analysis of different conformational, structural and functional problems related to organic and biologically interesting compound classes will be covered."
+  },
+  "26960": {
+    "title": "Green Chemistry and Technology",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "account for concepts linked to green chemistry",
+      "account for fundamental principles and methodologies of importance for green chemical technology",
+      "describe the correlation between green chemistry and sustainability",
+      "apply quantitative parameters to decribe environmental aspects of chemical reactions and processes",
+      "assess the sustainability of chemical technologies from an environmental view point",
+      "accumulate knowledge from literature sources on green chemistry and technology",
+      "plan and outline a research project on green chemical technology",
+      "present a research project which illustrates the curriculum in the course"
+    ],
+    "content": "Renewable chemicals and fuels. Sustainable energy sources and energy production. Technologies to reduce air pollution. Sustainable production of bulk chemicals."
+  },
+  "26970": {
+    "title": "Presentation and Discussion of Research and Literature within Inorganic Chemistry and Materials Science",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Present research project design orally, in a clear, concise manner",
+      "Present research project results orally, in a clear, concise manner",
+      "Present primary literature orally, in a clear, concise manner",
+      "Present primary literature orally with focus on relevant main messages",
+      "Demonstrate familiarity with state-of-the-art chemistry research within one's own field at an international high level",
+      "Demonstrate familiarity with state-of-the-art related to research at DTU Chemistry at an intermediary level",
+      "Demonstrate knowledge of synthetic techniques in chemistry research",
+      "Demonstrate knowledge of analytic techniques in chemistry research",
+      "Be able to discuss one's own chemistry research at an international high level",
+      "Be able to discuss ongoing research at DTU Chemistry at an intermediary level"
+    ],
+    "content": "Mandatory participation in group meetings, presentation of research project design and results, as well as the presentation of relevant literature. Discussion of results and state-of-the-art research within the following topics: Inorganic chemistry, Materials, Catalysis, Coordination chemistry, and related disciplines."
+  },
+  "26991": {
+    "title": "Topics in Modern Polymer Chemistry and Physics",
+    "department": "26 Department of Chemistry",
+    "learning_objectives": [
+      "Prepare pedagogical slides for a digital presentation of a scientific subject",
+      "Quickly make himself/herself acquainted with scientific papers in different areas of modern polymer chemistry and physics",
+      "Analyze and review the scientific methods used in a research publication",
+      "Evaluate and give constructive criticism of presentations given by other students",
+      "Convey academic content in a field where you are not an expert",
+      "Critically read a paper and identify its strengths and weaknesses",
+      "Know how a review of a paper is performed",
+      "Perform a literature search within a scientific area",
+      "Describe the background for a scientific area",
+      "Make a correct reference to the scientific literature",
+      "Make a proper citation analysis"
+    ],
+    "content": "The course covers a range of subjects in the fields of polymer chemistry and physics. Areas are defined in collaboration with the students and the teacher will ensure broadness in the subjects. The course will include training in literature search including citation analysis. The specific content of the course changes from semester to semester depending on the teachers and guests participating in the course and on the interests of the participating students. It is expected that the students prepare themselves for each of the presentations by reading background material."
+  }
+}

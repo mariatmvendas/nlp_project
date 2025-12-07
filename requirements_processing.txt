@@ -1,0 +1,7 @@
+warcio
+beautifulsoup4
+requests
+dspy
+python-dotenv
+tqdm
+lxml

@@ -1,0 +1,4224 @@
+{
+  "maintenance and repair engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/615920c5-4f63-4eb3-8b60-afaaed3ab1ff",
+    "essential_skills": [
+      "conduct quality control analysis",
+      "inspect machinery",
+      "use testing equipment",
+      "maintain machinery",
+      "perform machine maintenance",
+      "maintain equipment",
+      "perform test run",
+      "inspect industrial equipment",
+      "manage budgets",
+      "advise on efficiency improvements",
+      "work safely with machines",
+      "create solutions to problems",
+      "write technical reports",
+      "troubleshoot",
+      "resolve equipment malfunctions",
+      "conduct routine machinery checks"
+    ]
+  },
+  "packaging production manager": {
+    "uri": "http://data.europa.eu/esco/occupation/8de99659-5b10-4825-ac67-0c50189bcc3c",
+    "essential_skills": [
+      "maintain relationship with customers",
+      "maintain financial records",
+      "manage staff",
+      "comprehend financial business terminology",
+      "maintain relationship with suppliers",
+      "ensure quality control in packaging",
+      "design package",
+      "identify innovative concepts in packaging",
+      "comply with legal regulations",
+      "test package",
+      "conduct evaluation of quality standards",
+      "apply safety management",
+      "demonstrate proficiency in packaging standards",
+      "plan new packaging designs",
+      "promote sustainable packaging"
+    ]
+  },
+  "leather goods industrial engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/91d0f74b-8612-49cc-a7da-83ee3c4b94d9",
+    "essential_skills": [
+      "measure working time in goods production",
+      "apply methods for footwear and leather goods manufacturing",
+      "use IT tools",
+      "calculate the productivity of the production of footwear and leather goods",
+      "use communication techniques",
+      "plan leather goods manufacture",
+      "communicate commercial and technical issues in foreign languages",
+      "reduce environmental impact of footwear manufacturing"
+    ]
+  },
+  "leather production planner": {
+    "uri": "http://data.europa.eu/esco/occupation/97d65832-3817-4ded-946b-cfc4a0237b9a",
+    "essential_skills": [
+      "manage quality of leather throughout the production process",
+      "schedule production",
+      "execute working instructions",
+      "liaise with colleagues",
+      "identify with the company's goals",
+      "negotiate with stakeholders",
+      "meet deadlines",
+      "adapt to changing situations",
+      "manage supplies",
+      "use IT tools",
+      "create solutions to problems",
+      "work in textile manufacturing teams",
+      "use communication techniques"
+    ]
+  },
+  "food and beverage packaging technologist": {
+    "uri": "http://data.europa.eu/esco/occupation/8a925aca-f636-437c-8962-5deae170e246",
+    "essential_skills": [
+      "care for food aesthetic",
+      "monitor filling machines",
+      "monitor packaging operations",
+      "analyse packaging requirements",
+      "keep up with innovations in food manufacturing",
+      "apply HACCP",
+      "apply requirements concerning manufacturing of food and beverages",
+      "manage packaging development cycle from concept to launch",
+      "identify innovative concepts in packaging",
+      "select adequate packaging for food products",
+      "watch food product trends",
+      "apply GMP",
+      "manage packaging material"
+    ]
+  },
+  "homologation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ec5a067f-6278-4e35-990f-c9b7205a9ff4",
+    "essential_skills": [
+      "write technical reports",
+      "attend to detail in preparation for audits",
+      "ensure products meet regulatory requirements",
+      "record test data",
+      "read standard blueprints",
+      "liaise with engineers",
+      "report test findings",
+      "keep up-to-date with regulations",
+      "manage product testing",
+      "ensure conformity to specifications",
+      "prepare compliance documents",
+      "identify legal requirements",
+      "interpret technical requirements",
+      "provide homologation management services",
+      "ensure compliance with environmental legislation in food production",
+      "automotive engineering",
+      "advise on homologation procedure"
+    ]
+  },
+  "clothing technologist": {
+    "uri": "http://data.europa.eu/esco/occupation/2bf5169b-2c89-451a-9274-e2b4bc1f9487",
+    "essential_skills": [
+      "follow a tech pack",
+      "alter wearing apparel",
+      "interpret technical texts",
+      "inspect wearing apparel products",
+      "ensure equipment maintenance",
+      "analyse supply chain strategies",
+      "manage production systems",
+      "apply health and safety standards",
+      "prepare production prototypes",
+      "make technical drawings of fashion pieces",
+      "manufacture wearing apparel products",
+      "control textile process",
+      "distinguish accessories",
+      "distinguish fabrics",
+      "evaluate garment quality",
+      "manage briefs for clothing manufacturing",
+      "use textile technique for hand-made products",
+      "coordinate manufacturing production activities",
+      "create patterns for garments",
+      "operate computerised control systems",
+      "operate garment manufacturing machines",
+      "perform process control in the wearing apparel industry",
+      "write technical reports",
+      "measure working time in goods production",
+      "develop recycling programs"
+    ]
+  },
+  "industrial engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/53d2052f-edc0-4f44-8be1-164526412bfe",
+    "essential_skills": [
+      "use technical drawing software",
+      "optimise production processes parameters",
+      "adjust engineering designs",
+      "coordinate manufacturing production activities",
+      "approve engineering design",
+      "define technical requirements",
+      "perform scientific research"
+    ]
+  },
+  "manufacturing engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/6818c837-072a-4120-b913-bd360b7b14d0",
+    "essential_skills": [
+      "use technical drawing software",
+      "perform scientific research",
+      "approve engineering design",
+      "ensure health and safety in manufacturing",
+      "ensure material compliance",
+      "advise on manufacturing problems",
+      "assess financial viability",
+      "adjust engineering designs"
+    ]
+  },
+  "production engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/d7380260-1386-4e36-98b5-8115ca4a3536",
+    "essential_skills": [
+      "perform scientific research",
+      "lead process optimisation",
+      "adjust engineering designs",
+      "control production",
+      "approve engineering design",
+      "assess financial viability",
+      "optimise production",
+      "use technical drawing software"
+    ]
+  },
+  "automation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/bb609566-3ab6-44dd-8f48-cf0b15b96827",
+    "essential_skills": [
+      "prepare production prototypes",
+      "design prototypes",
+      "manage personal professional development",
+      "manage research data",
+      "demonstrate disciplinary expertise",
+      "define technical requirements",
+      "analyse test data",
+      "synthesise information",
+      "interact professionally in research and professional environments",
+      "develop mechatronic test procedures",
+      "gather technical information",
+      "design automation components",
+      "adjust engineering designs",
+      "develop electronic test procedures",
+      "report analysis results",
+      "approve engineering design",
+      "conduct quality control analysis",
+      "perform project management",
+      "use technical drawing software",
+      "operate open source software",
+      "think abstractly",
+      "record test data",
+      "simulate mechatronic design concepts",
+      "monitor manufacturing quality standards",
+      "conduct literature research"
+    ]
+  },
+  "food production engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/2f26a52b-cf45-4282-9138-478252161f00",
+    "essential_skills": [
+      "monitor equipment condition",
+      "apply GMP",
+      "develop food production processes",
+      "configure plants for food industry",
+      "manage all process engineering activities",
+      "keep up with innovations in food manufacturing",
+      "disaggregate the production plan",
+      "mitigate waste of resources",
+      "manage corrective actions",
+      "keep up-to-date with regulations",
+      "apply requirements concerning manufacturing of food and beverages",
+      "disassemble equipment",
+      "carry out checks of production plant equipment",
+      "apply HACCP"
+    ]
+  },
+  "surface engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+    "essential_skills": [
+      "execute analytical mathematical calculations",
+      "use technical drawing software",
+      "perform scientific research",
+      "adjust engineering designs",
+      "approve engineering design"
+    ]
+  },
+  "process engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/b5eaf231-77ad-4a86-8e54-15cc4398aad2",
+    "essential_skills": [
+      "use technical drawing software",
+      "apply advanced manufacturing",
+      "interpret technical requirements",
+      "manage engineering project",
+      "analyse production processes for improvement",
+      "define technical requirements",
+      "troubleshoot",
+      "perform scientific research"
+    ]
+  },
+  "textile technologist": {
+    "uri": "http://data.europa.eu/esco/occupation/85acc7e9-1fac-4e91-962b-8b8031f39487",
+    "essential_skills": [
+      "check quality of products in textile production line",
+      "manufacture braided products",
+      "conduct textile testing operations",
+      "oversee yarn characterisation",
+      "control textile process",
+      "set-up weft knitting machines",
+      "use sustainable materials and components",
+      "use textile technique for hand-made products",
+      "use weaving machine technologies",
+      "distinguish accessories",
+      "develop specifications of technical textiles",
+      "seek innovation in current practices",
+      "conduct quality control analysis",
+      "convert textile fibres into sliver"
+    ]
+  },
+  "civil engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/d7d986e1-7333-431b-9719-0c5c6939e360",
+    "essential_skills": [
+      "ensure compliance with safety legislation",
+      "perform project management",
+      "operate open source software",
+      "manage personal professional development",
+      "think abstractly",
+      "demonstrate disciplinary expertise",
+      "liaise with architects",
+      "synthesise information",
+      "interact professionally in research and professional environments",
+      "use technical drawing software",
+      "adjust engineering designs",
+      "approve engineering design",
+      "manage research data"
+    ]
+  },
+  "mining geotechnical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/efc75d4e-dfbf-4178-929c-0ae198801c36",
+    "essential_skills": [
+      "design infrastructure for surface mines",
+      "address problems critically",
+      "prepare scientific reports",
+      "plan geotechnical investigations in the field",
+      "use mine planning software",
+      "advise on geology for mineral extraction",
+      "manage geotechnical staff",
+      "advise on construction materials",
+      "supervise staff"
+    ]
+  },
+  "drainage engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/a377fafb-7e6e-4925-bc64-8099b58aafb8",
+    "essential_skills": [
+      "analyse route possibilities in pipeline projects",
+      "identify risk of flooding",
+      "survey sites for pipeline installation",
+      "consider the impact of material characteristics on pipeline flows",
+      "ensure regulatory compliance in pipeline infrastructures",
+      "ensure compliance with environmental legislation",
+      "adjust engineering designs",
+      "use technical drawing software",
+      "approve engineering design",
+      "mitigate environmental impact of pipeline projects",
+      "design drainage well systems",
+      "perform scientific research",
+      "ensure compliance with safety legislation",
+      "create designs for pipeline engineering"
+    ]
+  },
+  "hydropower engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/e12f08fb-4748-4388-9489-b647df60332a",
+    "essential_skills": [
+      "operate scientific measuring equipment",
+      "use CAD software",
+      "promote innovative infrastructure design",
+      "approve engineering design",
+      "perform scientific research",
+      "design electric power systems",
+      "troubleshoot",
+      "perform project management",
+      "use technical drawing software",
+      "use CAM software",
+      "draw blueprints",
+      "manage engineering project",
+      "perform risk analysis",
+      "examine engineering principles"
+    ]
+  },
+  "construction engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/2a914d26-42aa-46b5-acf3-097d51ba4617",
+    "essential_skills": [
+      "advise on building matters",
+      "integrate measures in architectural designs",
+      "define technical requirements",
+      "satisfy technical requirements",
+      "execute feasibility study",
+      "oversee construction project",
+      "integrate building requirements in the architectural design",
+      "monitor construction site",
+      "apply numeracy skills",
+      "communicate with construction crews",
+      "consider building constraints in architectural designs"
+    ]
+  },
+  "transport engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/aad7819e-d62e-41de-a594-9f2be186a6c2",
+    "essential_skills": [
+      "promote the use of sustainable transport",
+      "adjust engineering designs",
+      "perform scientific research",
+      "manage budgets",
+      "use technical drawing software",
+      "design transportation systems",
+      "ensure compliance with safety legislation",
+      "approve engineering design",
+      "design wayside signalling interlockings",
+      "advise on use of land",
+      "execute analytical mathematical calculations",
+      "carry out statistical forecasts"
+    ]
+  },
+  "pipeline engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/57ac359a-ae52-4aea-bc9c-93af7efa502e",
+    "essential_skills": [
+      "consider the impact of material characteristics on pipeline flows",
+      "use measurement instruments",
+      "measure parts of manufactured products",
+      "perform pipeline routing studies",
+      "apply health and safety standards",
+      "integrate measures in architectural designs",
+      "oversee wetlands in project development",
+      "create designs for pipeline engineering",
+      "perform water analysis",
+      "ensure regulatory compliance in pipeline infrastructures",
+      "design pipelines with different coating solutions"
+    ]
+  },
+  "airport planning engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/bc1c82a5-0fc3-453f-8537-9d1a6e9e85aa",
+    "essential_skills": [
+      "use different communication channels",
+      "write work-related reports",
+      "create an airport master plan",
+      "design customised maps",
+      "direct airport subcontractors",
+      "manage airport development resources",
+      "monitor aviation growth trends",
+      "have computer literacy",
+      "implement strategic management",
+      "work in an aviation team",
+      "compile airport certification manuals",
+      "interact with airport stakeholders",
+      "comply with legal regulations",
+      "manage budgets",
+      "compare contractors' bids",
+      "execute feasibility study",
+      "apply airport standards and regulations"
+    ]
+  },
+  "water engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/fcf9024e-277c-43c7-8ec8-8903e5c9c576",
+    "essential_skills": [
+      "conserve water resource",
+      "develop flood remediation strategies",
+      "advise on irrigation projects",
+      "adjust engineering designs",
+      "use technical drawing software",
+      "ensure compliance with environmental legislation",
+      "lead a team in water management",
+      "analyse community needs",
+      "approve engineering design",
+      "create designs for pipeline engineering",
+      "interpret scientific data to assess water quality",
+      "perform scientific research",
+      "detect flaws in pipeline infrastructure",
+      "ensure compliance with safety legislation"
+    ]
+  },
+  "rail project engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/3f3748a7-4bb3-40b4-9ae3-1c5040c70f52",
+    "essential_skills": [
+      "maintain financial records",
+      "comply with legal regulations",
+      "have computer literacy",
+      "perform risk analysis",
+      "manage railway construction projects",
+      "monitor work site",
+      "apply technical communication skills",
+      "write technical reports",
+      "promote innovative infrastructure design",
+      "ensure compliance with environmental legislation",
+      "maintain relationship with suppliers",
+      "manage budgets",
+      "liaise with rail experts",
+      "promote environmental awareness",
+      "manage tender processes",
+      "audit contractors",
+      "give instructions to staff",
+      "use different communication channels",
+      "comprehend financial business terminology",
+      "apply numeracy skills",
+      "maintain relationship with customers",
+      "design customised maps",
+      "carry out navigational calculations",
+      "assess railway operations",
+      "follow ethical code of conduct in transport services",
+      "prepare railway technical studies"
+    ]
+  },
+  "geological engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/1bdb7d70-1769-4338-aa90-d25a90fe8a6d",
+    "essential_skills": [
+      "assess environmental impact",
+      "perform sample testing",
+      "use technical drawing software",
+      "environmental design",
+      "adjust engineering designs",
+      "execute feasibility study",
+      "ensure compliance with safety legislation",
+      "advise on building matters",
+      "approve engineering design",
+      "monitor geotechnical structures",
+      "perform scientific research"
+    ]
+  },
+  "environmental engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ac1fc6a9-70d2-475c-8fa0-82ef83830968",
+    "essential_skills": [
+      "process customer requests based on the REACh Regulation 1907 2006",
+      "abide by regulations on banned materials",
+      "address public health issues",
+      "adjust engineering designs",
+      "perform data analysis",
+      "analyse big data",
+      "monitor nature conservation",
+      "ensure compliance with safety legislation",
+      "conduct environmental surveys",
+      "approve engineering design",
+      "analyse environmental data",
+      "perform scientific research",
+      "show entrepreneurial spirit",
+      "analyse energy consumption",
+      "develop environmental remediation strategies",
+      "analyse information processes",
+      "make decisions",
+      "mitigate waste of resources",
+      "conduct quantitative research",
+      "advise on environmental remediation",
+      "solve problems",
+      "promote environmental awareness",
+      "use technical drawing software",
+      "think critically",
+      "carry out environmental audits",
+      "implement traceability systems",
+      "adapt to change"
+    ]
+  },
+  "waste treatment engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ab4dd4f9-ee6c-41cc-8b72-42ad0b13d1e2",
+    "essential_skills": [
+      "maintain waste collection records",
+      "monitor legislation developments",
+      "develop hazardous waste management strategies",
+      "adjust engineering designs",
+      "develop non-hazardous waste management strategies",
+      "develop waste management processes",
+      "assess environmental impact",
+      "approve engineering design",
+      "perform scientific research",
+      "use technical drawing software",
+      "advise on waste management procedures"
+    ]
+  },
+  "recycling specialist": {
+    "uri": "http://data.europa.eu/esco/occupation/7a523273-9fff-4f11-beb6-110eeaec1436",
+    "essential_skills": [
+      "update licenses",
+      "promote environmental awareness",
+      "coordinate shipments of recycling materials",
+      "identify new recycling opportunities",
+      "advise on waste management procedures",
+      "carry out environmental audits",
+      "follow recycling collection schedules",
+      "inspect recycling procedures",
+      "ensure compliance with environmental legislation",
+      "ensure compliance with waste legislative regulations",
+      "monitor legislation developments",
+      "manage recycling program budget",
+      "develop recycling programs",
+      "oversee quality control",
+      "obtain relevant licenses",
+      "build business relationships",
+      "maintain recycling records",
+      "train staff on recycling programs"
+    ]
+  },
+  "environmental mining engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/32548f7e-8c25-4c49-9f22-78dee3543704",
+    "essential_skills": [
+      "use technical drawing software",
+      "perform scientific research",
+      "ensure compliance with environmental legislation",
+      "supervise staff",
+      "communicate on minerals issues",
+      "approve engineering design",
+      "troubleshoot",
+      "maintain records of mining operations",
+      "communicate on the environmental impact of mining",
+      "prepare scientific reports",
+      "address problems critically",
+      "ensure compliance with safety legislation",
+      "develop environmental policy",
+      "adjust engineering designs",
+      "manage environmental impact",
+      "assess environmental impact"
+    ]
+  },
+  "wastewater engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/9740933e-e04a-41f6-af1f-a6d58c7eb0ec",
+    "essential_skills": [
+      "develop sewerage networks",
+      "create designs for pipeline engineering",
+      "monitor legislation developments",
+      "perform scientific research",
+      "ensure compliance with environmental legislation",
+      "ensure compliance with safety legislation",
+      "ensure regulatory compliance in pipeline infrastructures",
+      "mitigate environmental impact of pipeline projects",
+      "approve engineering design",
+      "adjust engineering designs",
+      "use technical drawing software"
+    ]
+  },
+  "environmental expert": {
+    "uri": "http://data.europa.eu/esco/occupation/a7358961-46d4-4715-ac1e-6148fd042510",
+    "essential_skills": [
+      "report pollution incidents",
+      "advise on pollution prevention",
+      "investigate pollution",
+      "measure pollution",
+      "perform environmental investigations",
+      "report on environmental issues",
+      "develop environmental policy",
+      "advise on environmental remediation",
+      "develop environmental remediation strategies",
+      "carry out environmental audits",
+      "analyse environmental data",
+      "advise on carbon emissions reduction",
+      "provide training in sustainable tourism development and management",
+      "conduct environmental surveys",
+      "assess environmental impact",
+      "collect samples for analysis",
+      "advise on chemical use reduction",
+      "create solutions to problems"
+    ]
+  },
+  "mechanical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644",
+    "essential_skills": [
+      "design a solar heating system",
+      "use technical drawing software",
+      "adjust engineering designs",
+      "perform feasibility study on solar heating",
+      "design heating and cooling emission systems",
+      "perform scientific research",
+      "define part requirements",
+      "define technical requirements",
+      "operate solar thermal energy systems for hot water and heating",
+      "perform a feasibility study on solar absorption cooling",
+      "approve engineering design",
+      "determine appropriate heating and cooling system",
+      "design a solar absorption cooling system"
+    ]
+  },
+  "agricultural engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4d5bd738-9202-4fd7-bd8c-7dbe914048de",
+    "essential_skills": [
+      "adjust engineering designs",
+      "assess financial viability",
+      "perform scientific research",
+      "execute feasibility study",
+      "troubleshoot",
+      "use technical drawing software",
+      "approve engineering design"
+    ]
+  },
+  "agricultural equipment design engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/a5dc92b4-9712-4bc5-a08a-f6efa07b855f",
+    "essential_skills": [
+      "perform scientific research",
+      "use technical drawing software",
+      "execute feasibility study",
+      "approve engineering design",
+      "use computer-aided engineering systems",
+      "read engineering drawings",
+      "troubleshoot",
+      "use CAD software",
+      "advise on safety improvements",
+      "adjust engineering designs"
+    ]
+  },
+  "fluid power engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/811595cc-3100-4ca0-b860-3a77349342ae",
+    "essential_skills": [
+      "use technical drawing software",
+      "execute feasibility study",
+      "read engineering drawings",
+      "approve engineering design",
+      "perform scientific research",
+      "troubleshoot",
+      "use computer-aided engineering systems",
+      "use CAD software",
+      "adjust engineering designs"
+    ]
+  },
+  "mechatronics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ab360abd-32e2-4e03-967d-a10758efffa7",
+    "essential_skills": [
+      "approve engineering design",
+      "test mechatronic units",
+      "synthesise information",
+      "perform data analysis",
+      "use technical drawing software",
+      "manage research data",
+      "simulate mechatronic design concepts",
+      "demonstrate disciplinary expertise",
+      "adjust engineering designs",
+      "analyse test data",
+      "conduct quality control analysis",
+      "conduct literature research",
+      "prepare production prototypes",
+      "interact professionally in research and professional environments",
+      "develop electronic test procedures",
+      "develop mechatronic test procedures",
+      "follow standards for machinery safety",
+      "report analysis results",
+      "think abstractly",
+      "design automation components",
+      "monitor manufacturing quality standards",
+      "design prototypes",
+      "gather technical information",
+      "perform project management",
+      "operate open source software",
+      "manage personal professional development",
+      "define technical requirements"
+    ]
+  },
+  "industrial tool design engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/8bc48c43-d976-458a-9e3c-ee784572351d",
+    "essential_skills": [
+      "troubleshoot",
+      "execute feasibility study",
+      "design prototypes",
+      "identify customer's needs",
+      "read engineering drawings",
+      "use technical drawing software",
+      "use CAD software",
+      "define part requirements",
+      "create solutions to problems",
+      "perform scientific research",
+      "adjust engineering designs",
+      "inspect industrial equipment",
+      "approve engineering design",
+      "use specialised design software"
+    ]
+  },
+  "naval architect": {
+    "uri": "http://data.europa.eu/esco/occupation/5a58da2b-2fa0-40d4-a9f5-fead48e7de88",
+    "essential_skills": [
+      "ensure vessel compliance with regulations",
+      "execute analytical mathematical calculations",
+      "assess structural integrity of ship for maritime usage",
+      "analyse ship operations",
+      "assess financial viability",
+      "execute feasibility study"
+    ]
+  },
+  "steam engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/0ba95ace-bdf5-4ee6-92af-32e1ec9c0de6",
+    "essential_skills": [
+      "use technical drawing software",
+      "design utility equipment",
+      "approve engineering design",
+      "adjust engineering designs",
+      "monitor utility equipment",
+      "perform scientific research"
+    ]
+  },
+  "heating, ventilation, air conditioning engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/1f97f6e6-0ac7-4e77-88ab-2e3801c5a223",
+    "essential_skills": [
+      "advise on fitted ventilation systems",
+      "approve engineering design",
+      "assess heating and cooling systems",
+      "design heat pump installations",
+      "identify fitted source for heat pumps",
+      "operate solar thermal energy systems for hot water and heating",
+      "perform a feasibility study on heat pumps",
+      "design district heating and cooling energy systems",
+      "adjust engineering designs",
+      "determine appropriate heating and cooling system",
+      "assess financial viability",
+      "design heating and cooling emission systems",
+      "use technical drawing software",
+      "assess energy consumption of ventilation systems",
+      "perform a feasibility study on electric heating",
+      "design an electric heating system",
+      "perform a feasibility study on district heating and cooling",
+      "execute feasibility study",
+      "perform scientific research"
+    ]
+  },
+  "optomechanical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ae8b19cc-8c6e-4a16-ada2-c15f97ded133",
+    "essential_skills": [
+      "perform project management",
+      "prepare production prototypes",
+      "report analysis results",
+      "read engineering drawings",
+      "demonstrate disciplinary expertise",
+      "operate scientific measuring equipment",
+      "adjust engineering designs",
+      "design optical prototypes",
+      "operate precision measuring equipment",
+      "manage personal professional development",
+      "model optical systems",
+      "think abstractly",
+      "perform data analysis",
+      "record test data",
+      "synthesise information",
+      "manage research data",
+      "operate open source software",
+      "conduct quality control analysis",
+      "develop optical test procedures",
+      "analyse test data",
+      "approve engineering design",
+      "interact professionally in research and professional environments",
+      "conduct literature research",
+      "test optical components"
+    ]
+  },
+  "rolling stock engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/7c2fbf7d-b934-4f62-8167-0ed90fb2a16f",
+    "essential_skills": [
+      "design wayside signalling interlockings",
+      "execute feasibility study",
+      "adjust engineering designs",
+      "analyse production processes for improvement",
+      "assess financial viability",
+      "approve engineering design",
+      "perform scientific research",
+      "control production",
+      "use technical drawing software",
+      "control compliance of railway vehicles regulations"
+    ]
+  },
+  "mine ventilation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/b3855886-bfee-4fd9-827e-2a0b6b4b4441",
+    "essential_skills": [
+      "supervise staff",
+      "address problems critically",
+      "manage emergency procedures",
+      "use mine planning software",
+      "design ventilation network",
+      "ensure compliance with safety legislation",
+      "manage mine ventilation",
+      "troubleshoot",
+      "prepare scientific reports"
+    ]
+  },
+  "packing machinery engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4e3fede9-5522-4624-91bc-b59c79fada02",
+    "essential_skills": [
+      "use computer-aided engineering systems",
+      "approve engineering design",
+      "plan new packaging designs",
+      "troubleshoot",
+      "use CAD software",
+      "analyse packaging requirements",
+      "use technical drawing software",
+      "perform scientific research",
+      "read engineering drawings",
+      "adjust engineering designs"
+    ]
+  },
+  "powertrain engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/5979893a-0a30-447b-8f33-1ea405600583",
+    "essential_skills": [
+      "monitor technology trends",
+      "approve engineering design",
+      "perform scientific research",
+      "apply health and safety standards",
+      "describe electric drive system",
+      "define technical requirements",
+      "use technical drawing software",
+      "assess financial viability",
+      "design hybrid operating strategies",
+      "conduct performance tests",
+      "evaluate vehicle ecological footprint",
+      "automotive engineering",
+      "assess powertrain",
+      "adjust engineering designs",
+      "compare alternative vehicles",
+      "manage engineering project",
+      "use CAD software"
+    ]
+  },
+  "mine mechanical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/fcbb66f5-843b-4152-9ce4-e7b19c2a88d9",
+    "essential_skills": [
+      "troubleshoot",
+      "maintain records of mining operations",
+      "use technical drawing software",
+      "manage emergency procedures",
+      "ensure compliance with safety legislation",
+      "procure mechanical machinery",
+      "advise on mine equipment",
+      "supervise staff",
+      "interpret mechanical mine machinery manuals",
+      "install mining machinery",
+      "maintain mine machinery",
+      "prepare scientific reports"
+    ]
+  },
+  "aerospace engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+    "essential_skills": [
+      "troubleshoot",
+      "execute feasibility study",
+      "adjust engineering designs",
+      "assess financial viability",
+      "use technical drawing software",
+      "perform scientific research",
+      "approve engineering design",
+      "ensure aircraft compliance with regulation"
+    ]
+  },
+  "aerodynamics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/9e47c727-5718-48f1-a567-6a4c09397a21",
+    "essential_skills": [
+      "use technical drawing software",
+      "evaluate engine performance",
+      "use technical documentation",
+      "execute analytical mathematical calculations",
+      "read engineering drawings",
+      "liaise with engineers",
+      "approve engineering design",
+      "adjust engineering designs",
+      "perform scientific research",
+      "examine engineering principles"
+    ]
+  },
+  "marine engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/c36fc197-1f5b-4563-acd8-6f1d06aa1c03",
+    "essential_skills": [
+      "adjust engineering designs",
+      "execute analytical mathematical calculations",
+      "perform scientific research",
+      "use technical drawing software",
+      "approve engineering design",
+      "use maritime English",
+      "ensure vessel compliance with regulations"
+    ]
+  },
+  "engine designer": {
+    "uri": "http://data.europa.eu/esco/occupation/dbc88790-a8c1-4dc4-9507-8f9dcff9c990",
+    "essential_skills": [
+      "use CAD software",
+      "conduct research on trends in design",
+      "calculate materials to build equipment",
+      "calculate design costs",
+      "stay up-to-date with vehicle trends",
+      "define part requirements",
+      "adjust engineering designs"
+    ]
+  },
+  "container equipment design engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/93b11f0f-69af-4ece-b9da-f29aab7d38d3",
+    "essential_skills": [
+      "execute feasibility study",
+      "adjust engineering designs",
+      "troubleshoot",
+      "use computer-aided engineering systems",
+      "create solutions to problems",
+      "perform scientific research",
+      "approve engineering design",
+      "use technical drawing software",
+      "use CAD software",
+      "read engineering drawings"
+    ]
+  },
+  "precision engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/994fe880-dc26-4f0f-a3cd-500709b6a665",
+    "essential_skills": [
+      "calibrate precision instrument",
+      "define part requirements",
+      "design microelectromechanical systems",
+      "use technical drawing software",
+      "design scientific equipment",
+      "perform scientific research",
+      "interpret technical requirements",
+      "manage engineering project",
+      "define technical requirements"
+    ]
+  },
+  "rotating equipment engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/24677ef2-512c-4f4a-bc1c-14bf374e9f22",
+    "essential_skills": [
+      "use computer-aided engineering systems",
+      "read engineering drawings",
+      "perform scientific research",
+      "read standard blueprints",
+      "advise on safety improvements",
+      "execute feasibility study",
+      "approve engineering design",
+      "use technical drawing software",
+      "use CAD software",
+      "adjust engineering designs",
+      "troubleshoot"
+    ]
+  },
+  "equipment engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/1c36dd08-f6a7-43f2-a889-beebedb71c25",
+    "essential_skills": [
+      "define technical requirements",
+      "use technical drawing software",
+      "interpret technical requirements",
+      "assess financial viability",
+      "perform scientific research",
+      "execute analytical mathematical calculations",
+      "manage engineering project",
+      "execute feasibility study"
+    ]
+  },
+  "tooling engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/79fed799-ab3a-43d9-bd91-414c2c3b2f57",
+    "essential_skills": [
+      "approve engineering design",
+      "estimate duration of work",
+      "use technical drawing software",
+      "perform scientific research",
+      "execute analytical mathematical calculations",
+      "provide cost benefit analysis reports",
+      "read engineering drawings",
+      "determine production feasibility",
+      "use CAD software",
+      "create a product's virtual model",
+      "adjust engineering designs",
+      "build a product's physical model",
+      "use computer-aided engineering systems"
+    ]
+  },
+  "welding engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/16cb1f72-3d8c-4404-84ec-9c31fbd7c86c",
+    "essential_skills": [
+      "apply arc welding techniques",
+      "draw design sketches",
+      "use technical drawing software",
+      "prepare production prototypes",
+      "operate welding equipment",
+      "liaise with managers",
+      "operate oxy-fuel welding torch",
+      "consult technical resources",
+      "apply technical communication skills",
+      "ensure fulfilment of legal requirements",
+      "define technical requirements",
+      "develop new welding techniques",
+      "spot metal imperfections",
+      "select filler metal",
+      "perform scientific research",
+      "adjust engineering designs",
+      "approve engineering design",
+      "operate soldering equipment",
+      "perform welding inspection",
+      "research welding techniques"
+    ]
+  },
+  "automotive engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/8d410283-865d-4cbb-acae-ac7f69d9cf26",
+    "essential_skills": [
+      "analyse production processes for improvement",
+      "perform scientific research",
+      "control production",
+      "automotive engineering",
+      "assess financial viability",
+      "anticipate change in car technology",
+      "adjust engineering designs",
+      "approve engineering design",
+      "perform market research",
+      "use technical drawing software",
+      "execute feasibility study"
+    ]
+  },
+  "rubber technologist": {
+    "uri": "http://data.europa.eu/esco/occupation/b4e26d7f-475e-4ada-b287-d669de03fb21",
+    "essential_skills": [
+      "propose alternative rubber compound ingredients",
+      "operate scientific measuring equipment",
+      "check quality of raw materials",
+      "test materials",
+      "record test data",
+      "analyse production processes for improvement",
+      "write technical reports",
+      "work safely with chemicals",
+      "manage environmental impact of operations",
+      "manage rubber products development",
+      "develop green compounding solutions",
+      "handle chemicals",
+      "test chemical samples",
+      "adjust engineering designs",
+      "use hand tools",
+      "develop rubber compound formulas"
+    ]
+  },
+  "synthetic materials engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/654ce97c-9ed1-4614-bc76-36f4a1f67557",
+    "essential_skills": [
+      "check quality of raw materials",
+      "handle chemicals",
+      "analyse production processes for improvement",
+      "work with chemicals",
+      "design process",
+      "manage environmental impact of operations",
+      "adjust engineering designs",
+      "manage processes",
+      "use hand tools",
+      "design engineering components",
+      "work safely with chemicals"
+    ]
+  },
+  "chemical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ec21ce88-ce14-49b6-be0a-cc53cf5a3a67",
+    "essential_skills": [
+      "work with chemicals",
+      "approve engineering design",
+      "test chemical samples",
+      "adjust engineering designs",
+      "forecast organisational risks",
+      "perform scientific research",
+      "develop components separation processes",
+      "assess environmental impact",
+      "apply health and safety standards",
+      "perform chemical experiments"
+    ]
+  },
+  "pharmaceutical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/e2a495fb-68a3-46f9-8753-6ce566a7a085",
+    "essential_skills": [
+      "ensure compliance with environmental legislation",
+      "forecast organisational risks",
+      "use technical drawing software",
+      "work with chemicals",
+      "adjust engineering designs",
+      "apply health and safety standards",
+      "write technical reports",
+      "perform scientific research",
+      "test production input materials",
+      "assess environmental impact",
+      "monitor plant production",
+      "approve engineering design",
+      "write batch record documentation",
+      "ensure compliance with safety legislation",
+      "examine engineering principles"
+    ]
+  },
+  "gas production engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/89860c2a-d217-432a-8636-84aa17f09c15",
+    "essential_skills": [
+      "adjust engineering designs",
+      "design natural gas processing systems",
+      "approve engineering design",
+      "use technical drawing software",
+      "design utility equipment",
+      "perform scientific research",
+      "ensure compliance with environmental legislation",
+      "test gas purity"
+    ]
+  },
+  "brewmaster": {
+    "uri": "http://data.europa.eu/esco/occupation/95cd3d64-20d0-4681-857d-d6c63d07349f",
+    "essential_skills": [
+      "exert quality control to processing food",
+      "manage food manufacturing laboratory",
+      "operate pneumatic conveyor chutes",
+      "measure density of liquids",
+      "manage time in food processing operations",
+      "ensure finished product meet requirements",
+      "manage staff",
+      "apply GMP",
+      "maintain updated professional knowledge",
+      "develop beverage manufacturing procedures",
+      "create new concepts",
+      "advise on beer production",
+      "clean food and beverage machinery",
+      "design beer recipes",
+      "manage budgets",
+      "apply HACCP",
+      "analyse samples of food and beverages",
+      "apply requirements concerning manufacturing of food and beverages",
+      "ensure sanitation",
+      "work in an organised manner",
+      "train employees",
+      "set production facilities standards",
+      "develop standard operating procedures in the food chain",
+      "monitor fermentation"
+    ]
+  },
+  "paper engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/c44c078d-85e4-40a3-9598-2c333d7a24ca",
+    "essential_skills": [
+      "perform scientific research",
+      "plan engineering activities",
+      "check quality of raw materials",
+      "check paper quality",
+      "monitor pulp quality",
+      "ensure compliance with safety legislation",
+      "test paper production samples",
+      "optimise production",
+      "monitor production developments"
+    ]
+  },
+  "food technologist": {
+    "uri": "http://data.europa.eu/esco/occupation/4b709f9e-6112-4d58-81b0-2d6e6a69d61b",
+    "essential_skills": [
+      "manage discarded products",
+      "apply requirements concerning manufacturing of food and beverages",
+      "ensure public safety and security",
+      "follow-up lab results",
+      "promote ethical eating",
+      "interpret data in food manufacturing",
+      "monitor processing conditions",
+      "manage the use of additives in food manufacturing",
+      "listen actively",
+      "collect samples for analysis",
+      "use new technologies in food manufacturing",
+      "watch food product trends",
+      "identify the factors causing changes in food during storage",
+      "lead process optimisation",
+      "strive for nutritional improvement of food manufacturing",
+      "manage food manufacturing laboratory",
+      "prepare visual data",
+      "read engineering drawings",
+      "improve chemical processes",
+      "monitor developments used for food industry",
+      "apply food technology principles",
+      "ensure responsible sourcing in food supply chains",
+      "keep up with innovations in food manufacturing",
+      "apply HACCP",
+      "manage ethics issues in the food industry",
+      "describe chemical innovation in products",
+      "apply GMP",
+      "analyse packaging requirements",
+      "develop food production processes",
+      "perform food risk analysis",
+      "assess HACCP implementation in plants",
+      "evaluate ingredient documentation from suppliers",
+      "write work-related reports",
+      "analyse samples of food and beverages"
+    ]
+  },
+  "biochemical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/f3e23761-0663-4ae0-97a2-0b2dd3fa38a1",
+    "essential_skills": [
+      "ensure compliance with safety legislation",
+      "speak different languages",
+      "perform scientific research",
+      "advise on manufacturing problems",
+      "develop biochemical manufacturing training materials",
+      "run laboratory simulations",
+      "think abstractly",
+      "advise on nitrate pollution",
+      "approve engineering design",
+      "draft scientific or academic papers and technical documentation",
+      "develop professional network with researchers and scientists",
+      "interpret 3D plans",
+      "interpret 2D plans",
+      "use chromatography software",
+      "adjust engineering designs",
+      "publish academic research",
+      "manage intellectual property rights",
+      "promote open innovation in research",
+      "perform project management",
+      "increase the impact of science on policy and society",
+      "disseminate results to the scientific community",
+      "promote the transfer of knowledge",
+      "manage open publications",
+      "mentor individuals",
+      "test samples for pollutants",
+      "apply for research funding",
+      "interact professionally in research and professional environments",
+      "evaluate research activities",
+      "apply research ethics and scientific integrity principles in research activities",
+      "use technical drawing software",
+      "conduct research across disciplines",
+      "ensure compliance with environmental legislation",
+      "manage findable accessible interoperable and reusable data",
+      "apply statistical analysis techniques",
+      "synthesise information",
+      "operate open source software",
+      "write scientific publications",
+      "manage research data",
+      "examine engineering principles",
+      "integrate gender dimension in research",
+      "manage chemical testing procedures",
+      "manage personal professional development",
+      "apply liquid chromatography",
+      "demonstrate disciplinary expertise",
+      "communicate with a non-scientific audience",
+      "promote the participation of citizens in scientific and research activities",
+      "document analysis results"
+    ]
+  },
+  "oenologist": {
+    "uri": "http://data.europa.eu/esco/occupation/497a65bf-04e5-48ed-939e-2a68419f8144",
+    "essential_skills": [
+      "assist bottling",
+      "exert quality control to processing food",
+      "store wine",
+      "tend wine manufacturing machines",
+      "set production facilities standards",
+      "analyse samples of food and beverages",
+      "handle wine sales",
+      "blend beverages",
+      "manage wine cellar inventory",
+      "perform detailed food processing operations",
+      "apply HACCP",
+      "monitor temperature in manufacturing process of food and beverages",
+      "operate pasteurisation processes",
+      "mark differences in colours",
+      "apply GMP",
+      "prepare containers for beverage fermentation",
+      "apply requirements concerning manufacturing of food and beverages",
+      "monitor winemaking process",
+      "check bottles for packaging",
+      "monitor the process of wine production",
+      "perform sensory evaluation of food products",
+      "filter wine"
+    ]
+  },
+  "gas distribution engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/7bc02fa7-7aaa-41a6-be5b-ab7a7b6684d3",
+    "essential_skills": [
+      "create designs for pipeline engineering",
+      "mitigate environmental impact of pipeline projects",
+      "approve engineering design",
+      "monitor legislation developments",
+      "ensure regulatory compliance in pipeline infrastructures",
+      "use technical drawing software",
+      "supervise gas distribution operations",
+      "perform scientific research",
+      "adjust engineering designs"
+    ]
+  },
+  "cider master": {
+    "uri": "http://data.europa.eu/esco/occupation/d2df16f3-87d7-4c6e-a640-95cee39a8f4e",
+    "essential_skills": [
+      "analyse samples of food and beverages",
+      "perform sensory evaluation of food products",
+      "apply requirements concerning manufacturing of food and beverages",
+      "manage budgets",
+      "keep task records",
+      "apply GMP",
+      "prepare containers for beverage fermentation",
+      "operate pasteurisation processes",
+      "assist bottling",
+      "manage food manufacturing laboratory",
+      "mitigate waste of resources",
+      "collect samples for analysis",
+      "set production facilities standards",
+      "maintain updated professional knowledge",
+      "analyse apple juice for cider production",
+      "check bottles for packaging",
+      "ensure finished product meet requirements",
+      "ensure sanitation",
+      "select apples",
+      "monitor fermentation",
+      "apply HACCP",
+      "design cider recipes",
+      "core apples",
+      "conduct apple fermentation",
+      "measure pH",
+      "follow hygienic procedures during food processing",
+      "manage staff"
+    ]
+  },
+  "patent engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/e047b8f5-9491-4da2-8816-7aa37ad2370d",
+    "essential_skills": [
+      "ensure law application",
+      "create patent draft",
+      "present arguments persuasively",
+      "advise on patents",
+      "analyse financial risk",
+      "provide legal advice"
+    ]
+  },
+  "materials engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4a375b68-88a0-4e5f-99ce-9b01341dfb81",
+    "essential_skills": [
+      "assess environmental impact",
+      "adjust engineering designs",
+      "test materials",
+      "develop advanced materials",
+      "perform chemical experiments",
+      "forecast organisational risks",
+      "work with chemicals",
+      "test chemical samples",
+      "create solutions to problems",
+      "perform scientific research",
+      "analyse production processes for improvement",
+      "develop material testing procedures",
+      "apply health and safety standards",
+      "approve engineering design",
+      "integrate new products in manufacturing"
+    ]
+  },
+  "nanoengineer": {
+    "uri": "http://data.europa.eu/esco/occupation/949ed945-f697-415e-b4c5-51d8abf7cfdf",
+    "essential_skills": [
+      "examine engineering principles",
+      "test chemical samples",
+      "perform chemical experiments",
+      "adjust engineering designs",
+      "perform scientific research",
+      "forecast organisational risks",
+      "apply health and safety standards",
+      "approve engineering design",
+      "assess environmental impact",
+      "work with chemicals"
+    ]
+  },
+  "wood technology engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/35cf772d-bbc9-4eb4-9ca6-5f982649d436",
+    "essential_skills": [
+      "plan engineering activities",
+      "distinguish wood quality",
+      "approve engineering design",
+      "adjust engineering designs",
+      "plan resource allocation",
+      "read standard blueprints",
+      "manipulate wood",
+      "monitor production developments",
+      "perform scientific research",
+      "use technical drawing software",
+      "advise customers on wood products",
+      "meet contract specifications",
+      "ensure compliance with safety legislation",
+      "draw blueprints"
+    ]
+  },
+  "autonomous driving specialist": {
+    "uri": "http://data.europa.eu/esco/occupation/e8fca903-6590-48a8-8902-094bb41ee90c",
+    "essential_skills": [
+      "approve engineering design",
+      "design sensors",
+      "assess financial viability",
+      "define software architecture",
+      "design integrated circuits",
+      "control the performance of the vehicle",
+      "manage ICT data architecture",
+      "model sensor",
+      "analyse test data",
+      "develop test procedures",
+      "report the results of treatment",
+      "test sensors",
+      "use technical drawing software",
+      "manage product testing",
+      "adjust engineering designs",
+      "draft design specifications",
+      "drive motor vehicle prototypes",
+      "perform scientific research"
+    ]
+  },
+  "textile, leather and footwear researcher": {
+    "uri": "http://data.europa.eu/esco/occupation/70182f44-e444-4bf3-940f-0c054c1d5917",
+    "essential_skills": [
+      "analyse experimental laboratory data",
+      "evaluate textile characteristics",
+      "reduce environmental impact of footwear manufacturing",
+      "measure yarn count",
+      "seek innovation in current practices",
+      "distinguish accessories",
+      "perform chemical experiments",
+      "distinguish fabrics",
+      "use textile finishing machine technologies",
+      "maintain work standards",
+      "test physical properties of textiles",
+      "conduct research on trends in design",
+      "manage scale-up experiments for manufacturing of products",
+      "monitor textile manufacturing developments"
+    ]
+  },
+  "dependability engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/07dfff6d-a0d0-4202-a697-fe9176c15999",
+    "essential_skills": [
+      "perform test run",
+      "troubleshoot",
+      "cooperate with colleagues",
+      "adjust engineering designs",
+      "perform failure analysis of production process",
+      "apply numeracy skills",
+      "identify process improvements",
+      "develop test procedures",
+      "perform risk analysis",
+      "analyse test data",
+      "manage engineering project",
+      "analyse production processes for improvement",
+      "develop strategy to solve problems",
+      "write work-related reports"
+    ]
+  },
+  "commissioning engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/76abbb82-c103-4d7a-a4c0-14dba4d6199a",
+    "essential_skills": [
+      "record test data",
+      "test performance of power plants",
+      "troubleshoot",
+      "collaborate with engineers",
+      "conduct quality control analysis",
+      "use measurement instruments",
+      "ensure conformity to specifications",
+      "present reports",
+      "check system parameters against reference values",
+      "read standard blueprints",
+      "write work-related reports",
+      "analyse test data",
+      "ensure fulfilment of legal requirements",
+      "ensure public safety and security",
+      "liaise with quality assurance",
+      "use testing equipment"
+    ]
+  },
+  "health and safety engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/a1273779-d2d4-4708-a406-62f7cdd26aab",
+    "essential_skills": [
+      "draw up risk assessment",
+      "approve engineering design",
+      "advise on safety improvements",
+      "prevent health and safety problems",
+      "monitor employee's health",
+      "adjust engineering designs",
+      "adhere to health well-being and safety"
+    ]
+  },
+  "fire prevention and protection engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4be368e3-badb-4b9f-9d0a-4d0f7565540a",
+    "essential_skills": [
+      "approve engineering design",
+      "operate fire extinguishers",
+      "perform scientific research",
+      "adjust engineering designs",
+      "conduct fire tests",
+      "prevent fire in a performance environment"
+    ]
+  },
+  "acoustical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/b065b637-5cb5-44d9-8c39-08004b51734e",
+    "essential_skills": [
+      "technically design a sound system",
+      "approve engineering design",
+      "perform soundchecks",
+      "use sound measuring instruments",
+      "perform scientific research",
+      "adjust engineering designs",
+      "prevent undesired changes to sound design",
+      "assess sound quality"
+    ]
+  },
+  "energy engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/b2cede50-82bb-4684-9f11-1930e12ad672",
+    "essential_skills": [
+      "approve engineering design",
+      "interact professionally in research and professional environments",
+      "design a solar absorption cooling system",
+      "operate solar thermal energy systems for hot water and heating",
+      "determine appropriate heating and cooling system",
+      "design a solar heating system",
+      "manage personal professional development",
+      "adjust engineering designs",
+      "synthesise information",
+      "perform project management",
+      "perform a feasibility study on solar absorption cooling",
+      "think abstractly",
+      "manage research data",
+      "perform feasibility study on solar heating",
+      "use technical drawing software",
+      "demonstrate disciplinary expertise",
+      "operate open source software"
+    ]
+  },
+  "onshore wind energy engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ba490796-46f7-45b7-827b-db6882fca3e1",
+    "essential_skills": [
+      "design wind turbines",
+      "read engineering drawings",
+      "adjust engineering designs",
+      "provide information on wind turbines",
+      "approve engineering design",
+      "develop test procedures",
+      "manage engineering project",
+      "perform data analysis",
+      "promote innovative infrastructure design",
+      "perform project management",
+      "report test findings",
+      "perform scientific research",
+      "research locations for wind farms",
+      "use technical drawing software",
+      "test wind turbine blades",
+      "design automation components",
+      "record test data",
+      "ensure compliance with environmental legislation",
+      "ensure compliance with noise standards",
+      "conduct engineering site audits",
+      "adjust voltage",
+      "ensure compliance with safety legislation"
+    ]
+  },
+  "alternative fuels engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/a75c740c-d8d9-41a7-ab1a-e69a6eb6eac1",
+    "essential_skills": [
+      "ensure compliance with safety legislation",
+      "use sustainable materials and components",
+      "adjust engineering designs",
+      "analyse energy consumption",
+      "use testing equipment",
+      "promote sustainable energy",
+      "execute feasibility study on hydrogen",
+      "approve engineering design",
+      "design electric power systems",
+      "identify energy needs",
+      "dispose of hazardous waste",
+      "use technical drawing software",
+      "ensure compliance with environmental legislation",
+      "assess hydrogen production technologies",
+      "develop energy saving concepts",
+      "use thermal management",
+      "conduct energy audit",
+      "design electrical systems",
+      "promote innovative infrastructure design",
+      "perform scientific research",
+      "plan maintenance activities",
+      "provide information on hydrogen"
+    ]
+  },
+  "renewable energy engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/0e99c929-364f-4b0a-8a64-2aab42420f00",
+    "essential_skills": [
+      "carry out energy management of facilities",
+      "ensure compliance with safety legislation",
+      "use technical drawing software",
+      "approve engineering design",
+      "inform on government funding",
+      "manage engineering project",
+      "use thermal management",
+      "adjust engineering designs",
+      "promote sustainable energy",
+      "perform project management",
+      "research locations for wind farms",
+      "provide information on solar panels",
+      "make electrical calculations",
+      "design wind turbines",
+      "provide information on geothermal heat pumps",
+      "adapt energy distribution schedules",
+      "provide information on wind turbines",
+      "use CAD software",
+      "perform scientific research"
+    ]
+  },
+  "solar energy engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/42dbb769-4c91-47dc-bd16-ec8e70c4180f",
+    "essential_skills": [
+      "adjust voltage",
+      "use thermal analysis",
+      "perform feasibility study on solar heating",
+      "promote sustainable energy",
+      "adjust engineering designs",
+      "examine engineering principles",
+      "provide information on solar panels",
+      "perform scientific research",
+      "design a solar heating system",
+      "operate solar thermal energy systems for hot water and heating",
+      "use technical drawing software",
+      "maintain solar energy systems",
+      "design solar energy systems",
+      "conduct engineering site audits",
+      "maintain concentrated solar power systems",
+      "approve engineering design",
+      "create CAD drawings",
+      "manage engineering project"
+    ]
+  },
+  "thermal engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/afbe50b0-6634-4677-a3e7-0aada10cb9a7",
+    "essential_skills": [
+      "perform a feasibility study on heat pumps",
+      "use technical drawing software",
+      "design an electric heating system",
+      "perform scientific research",
+      "approve engineering design",
+      "manage engineering project",
+      "design engineering components",
+      "design thermal equipment",
+      "design passive energy measures",
+      "adjust engineering designs",
+      "use thermal management",
+      "perform a feasibility study on electric heating",
+      "troubleshoot",
+      "provide information on geothermal heat pumps",
+      "operate solar thermal energy systems for hot water and heating",
+      "use thermal analysis",
+      "interpret 3D plans",
+      "interpret 2D plans",
+      "design thermal requirements"
+    ]
+  },
+  "nuclear engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/f14194e2-8e7f-4fc9-9c8c-78d9ae2e7284",
+    "essential_skills": [
+      "follow nuclear plant safety precautions",
+      "ensure compliance with radiation protection regulations",
+      "use technical drawing software",
+      "perform scientific research",
+      "develop radiation protection strategies",
+      "perform risk analysis",
+      "monitor nuclear power plant systems",
+      "calibrate precision instrument",
+      "ensure compliance with safety legislation",
+      "design strategies for nuclear emergencies",
+      "approve engineering design",
+      "adjust engineering designs",
+      "calculate exposure to radiation",
+      "ensure compliance with environmental legislation"
+    ]
+  },
+  "offshore renewable energy engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/c44c37a2-88c3-4ac2-9cf9-959f42deb02b",
+    "essential_skills": [
+      "ensure compliance with safety legislation",
+      "inspect offshore constructions",
+      "perform project management",
+      "manage engineering project",
+      "prevent marine pollution",
+      "address problems critically",
+      "research ocean energy projects",
+      "coordinate communication within a team",
+      "conduct engineering site audits",
+      "perform data analysis",
+      "use technical drawing software",
+      "read engineering drawings",
+      "approve engineering design",
+      "design offshore energy systems",
+      "design automation components",
+      "utilise decision support system",
+      "report test findings",
+      "develop test procedures",
+      "ensure compliance with environmental legislation in food production",
+      "research locations for offshore farms",
+      "adjust voltage",
+      "adjust engineering designs",
+      "use remote control equipment",
+      "perform scientific research"
+    ]
+  },
+  "geothermal engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/be845b10-21d0-49a7-b5b9-095828c32515",
+    "essential_skills": [
+      "adjust engineering designs",
+      "assess environmental impact",
+      "operate scientific measuring equipment",
+      "design geothermal energy systems",
+      "perform laboratory tests",
+      "design thermal requirements",
+      "design heat pump installations",
+      "apply statistical analysis techniques",
+      "ensure compliance with environmental legislation",
+      "apply health and safety standards",
+      "advise on building matters",
+      "perform feasibility study on geothermal energy",
+      "design thermal equipment",
+      "perform a feasibility study on heat pumps",
+      "approve engineering design"
+    ]
+  },
+  "energy systems engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/1ff61522-8947-4c95-b589-cb0e0539a62b",
+    "essential_skills": [
+      "perform risk analysis",
+      "draw blueprints",
+      "adapt energy distribution schedules",
+      "troubleshoot",
+      "manage engineering project",
+      "advise on heating systems energy efficiency",
+      "use technical drawing software",
+      "approve engineering design",
+      "promote innovative infrastructure design",
+      "examine engineering principles",
+      "carry out energy management of facilities",
+      "design electric power systems",
+      "inspect building systems",
+      "determine appropriate heating and cooling system",
+      "perform scientific research",
+      "identify energy needs",
+      "promote sustainable energy",
+      "adjust engineering designs"
+    ]
+  },
+  "dismantling engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/01989dd8-36c0-43cc-a82d-2bfc409de9c4",
+    "essential_skills": [
+      "manage schedule of tasks",
+      "lead a team",
+      "write stress-strain analysis reports",
+      "advise on machinery malfunctions",
+      "dismantle broken appliances",
+      "perform risk analysis",
+      "follow health and safety procedures in construction",
+      "perform safety data analysis",
+      "develop design plans",
+      "disassemble machines",
+      "instruct on safety measures",
+      "identify construction materials from blueprints",
+      "draw blueprints",
+      "disassemble equipment",
+      "review construction plans authorisations",
+      "develop project schedule"
+    ]
+  },
+  "bioengineer": {
+    "uri": "http://data.europa.eu/esco/occupation/f9433fdb-dde1-46cf-9e91-b49d243946a7",
+    "essential_skills": [
+      "develop bioremediation techniques",
+      "approve engineering design",
+      "perform scientific research",
+      "adjust engineering designs"
+    ]
+  },
+  "biomedical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/01ffb917-98dc-48c1-91ad-93c4104e791d",
+    "essential_skills": [
+      "develop test procedures",
+      "collect biological data",
+      "manage research data",
+      "approve engineering design",
+      "apply scientific methods",
+      "adjust engineering designs",
+      "execute analytical mathematical calculations",
+      "synthesise information",
+      "assess the feasibility of implementing developments",
+      "perform project management",
+      "operate open source software",
+      "perform scientific research",
+      "interact professionally in research and professional environments",
+      "think abstractly",
+      "demonstrate disciplinary expertise",
+      "manage personal professional development"
+    ]
+  },
+  "application engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/fde4372d-8293-42de-afbb-8b5a9b274fe7",
+    "essential_skills": [
+      "use an application-specific interface",
+      "use technical drawing software",
+      "interpret technical requirements",
+      "define technical requirements",
+      "manage engineering project",
+      "perform scientific research"
+    ]
+  },
+  "research engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/3dab5c3f-84d0-4d52-901d-dd262eaea509",
+    "essential_skills": [
+      "interpret technical requirements",
+      "define technical requirements",
+      "collect samples for analysis",
+      "gather experimental data",
+      "manage engineering project",
+      "use technical drawing software",
+      "execute feasibility study",
+      "perform scientific research"
+    ]
+  },
+  "contract engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/836f0a96-7546-4003-9fc8-714fc79199d4",
+    "essential_skills": [
+      "interpret technical requirements",
+      "use technical drawing software",
+      "assess financial viability",
+      "ensure compliance with purchasing and contracting regulations",
+      "manage engineering project",
+      "manage budgets",
+      "perform scientific research",
+      "manage contracts",
+      "build business relationships"
+    ]
+  },
+  "quality engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/30c0943c-caa1-411d-b273-26f475971273",
+    "essential_skills": [
+      "set quality assurance objectives",
+      "identify process improvements",
+      "report test findings",
+      "support implementation of quality management systems",
+      "record test data",
+      "undertake inspections",
+      "write inspection reports",
+      "inspect quality of products",
+      "define quality standards",
+      "analyse test data",
+      "recommend product improvements",
+      "perform risk analysis"
+    ]
+  },
+  "compliance engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/a950e88b-cb5e-4a7d-8a94-3f9460b487d7",
+    "essential_skills": [
+      "use technical drawing software",
+      "interpret technical requirements",
+      "create manufacturing guidelines",
+      "ensure compliance with legal requirements",
+      "perform scientific research",
+      "write specifications",
+      "define technical requirements",
+      "manage engineering project",
+      "perform inspections required by international conventions"
+    ]
+  },
+  "installation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/58c30193-d29f-4d22-8bf0-fd87346b91dd",
+    "essential_skills": [
+      "ensure compliance with construction project deadline",
+      "perform scientific research",
+      "work in a construction team",
+      "record test data",
+      "oversee construction project",
+      "perform project management",
+      "troubleshoot",
+      "perform risk analysis",
+      "follow health and safety procedures in construction"
+    ]
+  },
+  "logistics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/c4071145-a774-4cf4-aefa-ae18a385cca4",
+    "essential_skills": [
+      "manage logistics",
+      "perform scientific research",
+      "manage engineering project",
+      "execute analytical mathematical calculations",
+      "direct logistical functions",
+      "interpret technical requirements",
+      "use technical drawing software",
+      "define technical requirements"
+    ]
+  },
+  "calculation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/fbceeac6-798b-4307-a825-626707a753ad",
+    "essential_skills": [
+      "apply numeracy skills",
+      "record test data",
+      "operate precision measuring equipment",
+      "inspect quality of products",
+      "check stability of materials",
+      "run simulations",
+      "create a product's virtual model",
+      "check strength of materials",
+      "check durability of materials"
+    ]
+  },
+  "component engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/1f958638-066f-470c-9549-a9070ba280a6",
+    "essential_skills": [
+      "interpret technical requirements",
+      "define technical requirements",
+      "use technical drawing software",
+      "execute feasibility study",
+      "assess financial viability",
+      "perform scientific research",
+      "execute analytical mathematical calculations",
+      "manage engineering project"
+    ]
+  },
+  "design engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/6fc8f605-98b9-4218-b5e2-91c4c9c55c4d",
+    "essential_skills": [
+      "execute analytical mathematical calculations",
+      "execute feasibility study",
+      "use technical drawing software",
+      "interpret technical requirements",
+      "define technical requirements",
+      "perform scientific research",
+      "assess financial viability",
+      "present artistic design proposals",
+      "manage engineering project"
+    ]
+  },
+  "aviation ground systems engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4daee8bd-8400-4da6-ba52-30d4c193d1a9",
+    "essential_skills": [
+      "analyse software specifications",
+      "solve ICT system problems",
+      "interpret visual literacy",
+      "work in an aviation team",
+      "apply airport standards and regulations",
+      "carry out research on ground systems",
+      "execute software tests",
+      "utilise computer-aided software engineering tools",
+      "use different communication channels",
+      "use ICT equipment in maintenance activities",
+      "measure software usability",
+      "interact with airport stakeholders",
+      "write work-related reports",
+      "read 3D displays",
+      "ensure compliance with airport security measures",
+      "test ground system performance",
+      "supervise maintenance activities in airports"
+    ]
+  },
+  "quantity surveyor": {
+    "uri": "http://data.europa.eu/esco/occupation/0cca32c2-9308-4927-adb2-14771ab787f0",
+    "essential_skills": [
+      "oversee construction project",
+      "finish project within budget",
+      "manage contracts",
+      "advise on construction materials",
+      "prepare construction documents",
+      "manage budgets",
+      "order construction supplies",
+      "perform cost accounting activities",
+      "communicate with construction crews",
+      "identify customer objectives",
+      "keep records of work progress",
+      "control of expenses",
+      "calculate needs for construction supplies"
+    ]
+  },
+  "test engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/c8fa93eb-7c2c-42c3-b135-c2e825a6615e",
+    "essential_skills": [
+      "analyse test data",
+      "manage personal professional development",
+      "think abstractly",
+      "synthesise information",
+      "approve engineering design",
+      "perform project management",
+      "demonstrate disciplinary expertise",
+      "operate open source software",
+      "use technical drawing software",
+      "test hardware",
+      "interact professionally in research and professional environments",
+      "manage research data",
+      "analyse scientific data",
+      "adjust engineering designs"
+    ]
+  },
+  "robotics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/551a6797-3ca9-41fc-9dca-9a982a8fd8a6",
+    "essential_skills": [
+      "adjust engineering designs",
+      "develop computer vision system",
+      "perform scientific research",
+      "assess financial viability",
+      "design automation components",
+      "use technical drawing software",
+      "execute feasibility study",
+      "approve engineering design"
+    ]
+  },
+  "innovation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/29e8a27f-5e68-4d47-b991-5c41f835c72a",
+    "essential_skills": [
+      "define technology strategy",
+      "perform product planning",
+      "develop product design",
+      "keep updated on innovations in various business fields",
+      "develop new products",
+      "promote innovative infrastructure design",
+      "plan engineering activities",
+      "monitor technology trends",
+      "advise on patents",
+      "identify potential markets for companies",
+      "integrate new products in manufacturing",
+      "provide technical expertise",
+      "prepare production prototypes",
+      "apply for patents",
+      "promote open innovation in research",
+      "lead technology development of an organisation",
+      "identify technological needs",
+      "implement procurement of innovation",
+      "innovate in ICT"
+    ]
+  },
+  "optical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ab3c4d3e-3189-47ad-82af-57cdae3cb589",
+    "essential_skills": [
+      "interact professionally in research and professional environments",
+      "manage personal professional development",
+      "record test data",
+      "conduct quality control analysis",
+      "analyse test data",
+      "develop optical test procedures",
+      "approve engineering design",
+      "adjust engineering designs",
+      "model optical systems",
+      "design optical prototypes",
+      "think abstractly",
+      "synthesise information",
+      "demonstrate disciplinary expertise",
+      "test optical components",
+      "perform project management",
+      "operate scientific measuring equipment",
+      "conduct literature research",
+      "operate open source software",
+      "report analysis results",
+      "prepare production prototypes",
+      "manage research data"
+    ]
+  },
+  "photonics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/778c1d37-69f2-4184-ac98-03b7dbfba332",
+    "essential_skills": [
+      "demonstrate disciplinary expertise",
+      "report analysis results",
+      "model optical systems",
+      "read engineering drawings",
+      "prepare production prototypes",
+      "perform data analysis",
+      "test optical components",
+      "operate open source software",
+      "think abstractly",
+      "conduct quality control analysis",
+      "adjust engineering designs",
+      "analyse test data",
+      "design optical prototypes",
+      "interact professionally in research and professional environments",
+      "record test data",
+      "operate scientific measuring equipment",
+      "manage personal professional development",
+      "develop optical test procedures",
+      "manage research data",
+      "perform project management",
+      "conduct literature research",
+      "design optical systems",
+      "synthesise information",
+      "approve engineering design"
+    ]
+  },
+  "electronics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4d34a9ee-2653-4da0-bef7-f59294577224",
+    "essential_skills": [
+      "write technical reports",
+      "develop electronic test procedures",
+      "adjust engineering designs",
+      "design electrical systems",
+      "manage budgets",
+      "use technical drawing software",
+      "execute feasibility study",
+      "create technical plans",
+      "perform scientific research",
+      "design electronic systems",
+      "identify customer's needs",
+      "approve engineering design"
+    ]
+  },
+  "sensor engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4f4d33a1-0b41-4dd9-8a42-aeba5a3974ab",
+    "essential_skills": [
+      "approve engineering design",
+      "adjust engineering designs",
+      "design prototypes",
+      "operate open source software",
+      "manage research data",
+      "demonstrate disciplinary expertise",
+      "synthesise information",
+      "perform project management",
+      "use technical drawing software",
+      "model sensor",
+      "perform data analysis",
+      "think abstractly",
+      "design sensors",
+      "prepare production prototypes",
+      "develop electronic test procedures",
+      "read engineering drawings",
+      "abide by regulations on banned materials",
+      "conduct quality control analysis",
+      "test sensors",
+      "interact professionally in research and professional environments",
+      "manage personal professional development",
+      "record test data",
+      "analyse test data",
+      "report analysis results",
+      "operate scientific measuring equipment",
+      "conduct literature research"
+    ]
+  },
+  "computer hardware engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/92bb3d8c-8a9f-4cd7-80ec-247bbf173004",
+    "essential_skills": [
+      "read engineering drawings",
+      "think abstractly",
+      "promote open innovation in research",
+      "perform data analysis",
+      "conduct quality control analysis",
+      "manage open publications",
+      "adjust engineering designs",
+      "communicate with a non-scientific audience",
+      "apply research ethics and scientific integrity principles in research activities",
+      "operate scientific measuring equipment",
+      "test hardware",
+      "increase the impact of science on policy and society",
+      "speak different languages",
+      "perform scientific research",
+      "perform project management",
+      "design prototypes",
+      "develop professional network with researchers and scientists",
+      "prepare production prototypes",
+      "promote the participation of citizens in scientific and research activities",
+      "approve engineering design",
+      "design hardware",
+      "interact professionally in research and professional environments",
+      "analyse test data",
+      "synthesise information",
+      "publish academic research",
+      "demonstrate disciplinary expertise",
+      "apply for research funding",
+      "manage personal professional development",
+      "abide by regulations on banned materials",
+      "draft scientific or academic papers and technical documentation",
+      "operate open source software",
+      "evaluate research activities",
+      "write scientific publications",
+      "manage research data",
+      "promote the transfer of knowledge",
+      "model hardware",
+      "record test data",
+      "conduct research across disciplines",
+      "conduct literature research",
+      "manage intellectual property rights",
+      "report analysis results",
+      "integrate gender dimension in research",
+      "use technical drawing software",
+      "disseminate results to the scientific community",
+      "manage findable accessible interoperable and reusable data",
+      "mentor individuals"
+    ]
+  },
+  "microelectronics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/8c0f59c9-9a47-42e7-8287-aab19df4e6ab",
+    "essential_skills": [
+      "report analysis results",
+      "prepare production prototypes",
+      "interact professionally in research and professional environments",
+      "think abstractly",
+      "operate open source software",
+      "perform data analysis",
+      "synthesise information",
+      "operate scientific measuring equipment",
+      "perform scientific research",
+      "manage research data",
+      "analyse test data",
+      "design microelectronics",
+      "ensure material compliance",
+      "process customer requests based on the REACh Regulation 1907 2006",
+      "conduct quality control analysis",
+      "record test data",
+      "adjust engineering designs",
+      "conduct literature research",
+      "use technical drawing software",
+      "abide by regulations on banned materials",
+      "model microelectronics",
+      "approve engineering design",
+      "perform project management",
+      "design prototypes",
+      "manage personal professional development",
+      "develop electronic test procedures",
+      "test microelectronics",
+      "read engineering drawings",
+      "demonstrate disciplinary expertise"
+    ]
+  },
+  "integrated circuit design engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/fd1c83b3-60d5-4a5f-86c5-94dc2842c246",
+    "essential_skills": [
+      "customise drafts",
+      "liaise with engineers",
+      "design integrated circuits",
+      "design electronic systems",
+      "use technical drawing software",
+      "create technical plans",
+      "use CAD software"
+    ]
+  },
+  "power electronics engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/7f46db3a-754b-4bda-b287-5932fa062ee9",
+    "essential_skills": [
+      "adjust engineering designs",
+      "use technical drawing software",
+      "design prototypes",
+      "report analysis results",
+      "conduct literature research",
+      "approve engineering design",
+      "perform data analysis",
+      "prepare production prototypes",
+      "develop electronic test procedures",
+      "design electromechanical systems",
+      "design power electronics",
+      "draft design specifications",
+      "record test data",
+      "test microelectronics",
+      "interpret circuit diagrams",
+      "dispose of hazardous waste",
+      "analyse test data",
+      "test power electronics",
+      "model power electronics",
+      "define technical requirements",
+      "ensure material compliance",
+      "conduct quality control analysis",
+      "operate electronic measuring instruments"
+    ]
+  },
+  "microsystem engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/7f0fe7d3-54c6-41e9-88ba-9d4f0f1a46b4",
+    "essential_skills": [
+      "think abstractly",
+      "conduct literature research",
+      "interact professionally in research and professional environments",
+      "record test data",
+      "manage research data",
+      "conduct quality control analysis",
+      "adjust engineering designs",
+      "report analysis results",
+      "test microelectromechanical systems",
+      "read engineering drawings",
+      "abide by regulations on banned materials",
+      "use technical drawing software",
+      "perform project management",
+      "design microelectromechanical systems",
+      "design prototypes",
+      "manage personal professional development",
+      "synthesise information",
+      "demonstrate disciplinary expertise",
+      "develop microelectromechanical system test procedures",
+      "approve engineering design",
+      "operate open source software",
+      "operate scientific measuring equipment",
+      "perform data analysis",
+      "analyse test data",
+      "prepare production prototypes"
+    ]
+  },
+  "microelectronics materials engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/e6dfc67e-331e-4468-a249-347a08decbdb",
+    "essential_skills": [
+      "perform laboratory tests",
+      "perform data analysis",
+      "read engineering drawings",
+      "record test data",
+      "use specific data analysis software",
+      "abide by regulations on banned materials",
+      "develop hazardous waste management strategies",
+      "analyse big data",
+      "report analysis results",
+      "test materials",
+      "apply soldering techniques",
+      "inspect semiconductor components",
+      "apply statistical analysis techniques",
+      "dispose of soldering waste",
+      "join metals",
+      "manage data",
+      "analyse test data",
+      "perform chemical experiments",
+      "test microelectromechanical systems",
+      "work with chemicals",
+      "perform data mining"
+    ]
+  },
+  "language engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/4874fa37-0cd1-4a68-aed8-a838851f242d",
+    "essential_skills": [
+      "follow translation quality standards",
+      "define technical requirements",
+      "use technical drawing software",
+      "conduct ICT code review",
+      "interpret technical requirements",
+      "manage engineering project",
+      "evaluate translation technologies",
+      "apply statistical analysis techniques",
+      "develop code exploits",
+      "perform scientific research"
+    ]
+  },
+  "microelectronics smart manufacturing engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/82616669-cc82-4455-9332-a2df209e9f3e",
+    "essential_skills": [
+      "develop hazardous waste management strategies",
+      "inspect quality of products",
+      "monitor plant production",
+      "program firmware",
+      "interpret current data",
+      "apply advanced manufacturing",
+      "establish data processes",
+      "manage data",
+      "draft bill of materials",
+      "report analysis results",
+      "liaise with engineers",
+      "manage discarded products",
+      "define manufacturing quality criteria",
+      "ensure health and safety in manufacturing",
+      "execute analytical mathematical calculations",
+      "analyse production processes for improvement",
+      "manage data collection systems",
+      "set quality assurance objectives",
+      "integrate new products in manufacturing",
+      "apply statistical analysis techniques",
+      "perform risk analysis",
+      "abide by regulations on banned materials",
+      "use specific data analysis software",
+      "solder electronics",
+      "prepare assembly drawings",
+      "dispose of soldering waste",
+      "perform data mining",
+      "develop assembly instructions",
+      "assess the life cycle of resources",
+      "perform resource planning",
+      "analyse big data",
+      "apply soldering techniques",
+      "assemble printed circuit boards",
+      "read engineering drawings"
+    ]
+  },
+  "medical device engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/0c7c9606-fde3-4658-8136-8fe0c9b8bd09",
+    "essential_skills": [
+      "think abstractly",
+      "approve engineering design",
+      "manage personal professional development",
+      "develop medical device test procedures",
+      "design prototypes",
+      "conduct literature research",
+      "prepare production prototypes",
+      "demonstrate disciplinary expertise",
+      "model medical devices",
+      "operate open source software",
+      "read engineering drawings",
+      "manage research data",
+      "record test data",
+      "conduct quality control analysis",
+      "interact professionally in research and professional environments",
+      "perform scientific research",
+      "use technical drawing software",
+      "perform data analysis",
+      "design medical devices",
+      "synthesise information",
+      "adjust engineering designs",
+      "operate scientific measuring equipment",
+      "test medical devices",
+      "report analysis results"
+    ]
+  },
+  "microelectronics designer": {
+    "uri": "http://data.europa.eu/esco/occupation/7b4744a8-a4e3-4104-9b74-4ec54108af7b",
+    "essential_skills": [
+      "use CAM software",
+      "review drafts",
+      "prepare assembly drawings",
+      "interpret circuit diagrams",
+      "integrate system components",
+      "interpret electronic design specifications",
+      "read engineering drawings",
+      "draft bill of materials",
+      "coordinate engineering teams",
+      "create a product's virtual model",
+      "integrate new products in manufacturing",
+      "design electronic systems",
+      "adjust engineering designs",
+      "design sensors",
+      "approve engineering design",
+      "design integrated circuits",
+      "apply technical communication skills",
+      "model sensor",
+      "program firmware",
+      "develop product design",
+      "monitor system performance",
+      "read assembly drawings",
+      "customise drafts",
+      "develop assembly instructions",
+      "design circuits using CAD",
+      "abide by regulations on banned materials",
+      "use technical drawing software",
+      "use CAD software",
+      "design prototypes"
+    ]
+  },
+  "flight test engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/608edf30-fe37-4ae5-bdd1-2d3a8fd347bd",
+    "essential_skills": [
+      "adjust engineering designs",
+      "analyse test data",
+      "operate two-way radio systems",
+      "operate radio navigation instruments",
+      "use technical drawing software",
+      "ensure aircraft compliance with regulation",
+      "approve engineering design",
+      "perform scientific research",
+      "oversee aircraft sensor and recording systems",
+      "plan test flights"
+    ]
+  },
+  "optoelectronic engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/35d41f4f-334b-452e-9e31-99f376302493",
+    "essential_skills": [
+      "conduct quality control analysis",
+      "synthesise information",
+      "perform data analysis",
+      "manage research data",
+      "prepare production prototypes",
+      "design optical prototypes",
+      "conduct literature research",
+      "think abstractly",
+      "manage personal professional development",
+      "interpret circuit diagrams",
+      "operate precision measuring equipment",
+      "report analysis results",
+      "model optical systems",
+      "interact professionally in research and professional environments",
+      "record test data",
+      "develop electronic test procedures",
+      "operate open source software",
+      "develop optical test procedures",
+      "adjust engineering designs",
+      "read engineering drawings",
+      "demonstrate disciplinary expertise",
+      "approve engineering design",
+      "perform project management",
+      "operate scientific measuring equipment",
+      "test optical components",
+      "analyse test data"
+    ]
+  },
+  "satellite engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/24161923-e3e6-4096-b377-f1ee8a7ea31b",
+    "essential_skills": [
+      "perform scientific research",
+      "monitor satellites",
+      "troubleshoot",
+      "approve engineering design",
+      "adjust engineering designs",
+      "log transmitter readings",
+      "use technical drawing software"
+    ]
+  },
+  "predictive maintenance expert": {
+    "uri": "http://data.europa.eu/esco/occupation/8edd8bff-cb59-4c9c-ab0f-59e77d18be48",
+    "essential_skills": [
+      "analyse big data",
+      "advise on equipment maintenance",
+      "design sensors",
+      "gather data",
+      "apply information security policies",
+      "develop data processing applications",
+      "model sensor",
+      "ensure equipment maintenance",
+      "perform data analysis",
+      "apply statistical analysis techniques",
+      "manage data",
+      "test sensors"
+    ]
+  },
+  "instrumentation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/e6800524-eec2-4c33-af0e-6f36d1d679bc",
+    "essential_skills": [
+      "design control systems",
+      "analyse big data",
+      "use remote control equipment",
+      "develop instrumentation systems",
+      "perform data analysis",
+      "abide by regulations on banned materials",
+      "execute feasibility study",
+      "approve engineering design",
+      "test sensors",
+      "perform scientific research",
+      "use specific data analysis software",
+      "adjust engineering designs"
+    ]
+  },
+  "smart home engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/716df735-77eb-47c8-8c06-d86e46903989",
+    "essential_skills": [
+      "apply technical communication skills",
+      "design application interfaces",
+      "develop software prototype",
+      "design electrical systems",
+      "assess integrated domotics systems",
+      "design a domotic system in buildings",
+      "cooperate with colleagues",
+      "create CAD drawings",
+      "provide advice to hatcheries",
+      "communicate with customers",
+      "design electronic systems",
+      "perform ICT troubleshooting",
+      "develop energy saving concepts"
+    ]
+  },
+  "electrical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/86ca306c-ab99-420a-9e2a-aa73c5c4de22",
+    "essential_skills": [
+      "approve engineering design",
+      "perform scientific research",
+      "adjust engineering designs",
+      "use technical drawing software",
+      "define technical requirements",
+      "perform energy simulations",
+      "design smart grids",
+      "abide by regulations on banned materials",
+      "perform smart grid feasibility study",
+      "define energy profiles"
+    ]
+  },
+  "electromagnetic engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/2026adb2-62d7-4b92-9ccb-105abdebe37d",
+    "essential_skills": [
+      "process customer requests based on the REACh Regulation 1907 2006",
+      "develop test procedures",
+      "use technical drawing software",
+      "think abstractly",
+      "design electromagnets",
+      "conduct literature research",
+      "ensure material compliance",
+      "abide by regulations on banned materials",
+      "record test data",
+      "interact professionally in research and professional environments",
+      "demonstrate disciplinary expertise",
+      "manage research data",
+      "adjust engineering designs",
+      "synthesise information",
+      "analyse test data",
+      "prepare production prototypes",
+      "operate scientific measuring equipment",
+      "approve engineering design",
+      "perform scientific research",
+      "report analysis results",
+      "model electromagnetic products",
+      "operate open source software",
+      "conduct quality control analysis",
+      "manage personal professional development",
+      "perform data analysis",
+      "read engineering drawings",
+      "design prototypes"
+    ]
+  },
+  "power distribution engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/ac37627c-a999-4779-997e-9795cc4f9a3d",
+    "essential_skills": [
+      "make electrical calculations",
+      "ensure safety in electrical power operations",
+      "use technical drawing software",
+      "assess financial viability",
+      "ensure compliance with electricity distribution schedule",
+      "ensure compliance with safety legislation",
+      "approve engineering design",
+      "manage electricity transmission system",
+      "develop electricity distribution schedule",
+      "inspect underground power cables",
+      "design smart grids",
+      "supervise electricity distribution operations",
+      "change power distribution systems",
+      "inspect overhead power lines",
+      "adapt energy distribution schedules",
+      "identify customer's needs",
+      "perform scientific research",
+      "ensure compliance with environmental legislation"
+    ]
+  },
+  "substation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/f1b89616-5dfe-40d4-8b02-58a6982b1a01",
+    "essential_skills": [
+      "design electric power systems",
+      "inspect facility sites",
+      "adjust engineering designs",
+      "make electrical calculations",
+      "create CAD drawings",
+      "ensure compliance with safety legislation",
+      "perform project management",
+      "ensure safety in electrical power operations",
+      "operate electronic measuring instruments",
+      "approve engineering design",
+      "use technical drawing software",
+      "manage engineering project",
+      "perform scientific research",
+      "ensure compliance with environmental legislation"
+    ]
+  },
+  "electromechanical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/77abfaec-a250-4765-95fa-6091e8da1bba",
+    "essential_skills": [
+      "report analysis results",
+      "demonstrate disciplinary expertise",
+      "gather technical information",
+      "synthesise information",
+      "use technical drawing software",
+      "test electromechanical systems",
+      "prepare production prototypes",
+      "abide by regulations on banned materials",
+      "model electromechanical systems",
+      "conduct literature research",
+      "interact professionally in research and professional environments",
+      "manage personal professional development",
+      "define technical requirements",
+      "monitor manufacturing quality standards",
+      "adjust engineering designs",
+      "record test data",
+      "perform project management",
+      "analyse test data",
+      "approve engineering design",
+      "think abstractly",
+      "design electromechanical systems",
+      "perform data analysis",
+      "operate open source software",
+      "manage research data",
+      "design prototypes"
+    ]
+  },
+  "mine electrical engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/e69697d0-2639-4aad-b73a-05e0b98357b1",
+    "essential_skills": [
+      "manage emergency procedures",
+      "procure electrical machinery",
+      "design circuits using CAD",
+      "maintain records of mining operations",
+      "maintain electrical mine machinery",
+      "troubleshoot",
+      "prepare scientific reports",
+      "advise on mine equipment",
+      "install electrical mining machinery",
+      "ensure compliance with safety legislation",
+      "develop improvements to the electrical systems",
+      "supervise staff"
+    ]
+  },
+  "electric power generation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/58db3ac6-5217-4d46-8a4c-126598be1d13",
+    "essential_skills": [
+      "use technical drawing software",
+      "promote sustainable energy",
+      "design electric power systems",
+      "ensure safety in electrical power operations",
+      "respond to electrical power contingencies",
+      "approve engineering design",
+      "ensure compliance with electricity distribution schedule",
+      "adjust engineering designs",
+      "develop strategies for electricity contingencies",
+      "shift energy demands",
+      "perform scientific research"
+    ]
+  },
+  "battery simulation engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/c2d36adb-ecf4-4823-980b-d84b0f11b2c8",
+    "essential_skills": [
+      "process data",
+      "troubleshoot",
+      "develop predictive models",
+      "run simulations",
+      "perform product testing",
+      "inspect data"
+    ]
+  },
+  "battery system engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/7648d5d9-cfab-4981-ba82-b66a9a41d37e",
+    "essential_skills": [
+      "troubleshoot",
+      "conform with production requirements",
+      "identify process improvements",
+      "develop predictive models",
+      "define integration strategy",
+      "analyse test data",
+      "develop new products",
+      "perform product testing"
+    ]
+  },
+  "telecommunications engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/02eb0ae6-ecdd-4602-9c8e-60ffe6dbe1e2",
+    "essential_skills": [
+      "support ICT system users",
+      "log transmitter readings",
+      "analyse network bandwidth requirements",
+      "adjust ICT system capacity",
+      "provide ICT system training",
+      "design computer network",
+      "define technical requirements",
+      "interact with users to gather requirements",
+      "design process",
+      "implement a virtual private network",
+      "use a complex communication system",
+      "use session border controller",
+      "estimate costs of installing telecommunication devices"
+    ]
+  },
+  "telecommunications analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/c5d36eef-df20-47a8-a332-5b4358fa83e3",
+    "essential_skills": [
+      "calibrate electronic instruments",
+      "use different communication channels",
+      "upgrade firmware",
+      "provide user documentation",
+      "install monitors for process control",
+      "operate electronic measuring instruments",
+      "operate call distribution system",
+      "execute analytical mathematical calculations",
+      "operate private branch exchange",
+      "use session border controller",
+      "provide ICT system training",
+      "provide cost benefit analysis reports",
+      "define technical requirements",
+      "communicate with customers",
+      "design process",
+      "analyse business processes"
+    ]
+  },
+  "ICT network engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d",
+    "essential_skills": [
+      "analyse network configuration and performance",
+      "design computer network",
+      "develop automated migration methods",
+      "analyse software specifications",
+      "use software design patterns",
+      "apply information security policies",
+      "debug software",
+      "implement ICT network diagnostic tools",
+      "use an application-specific interface",
+      "implement a virtual private network",
+      "define technology strategy",
+      "migrate existing data",
+      "collect customer feedback on applications",
+      "forecast future ICT network needs"
+    ]
+  },
+  "ICT capacity planner": {
+    "uri": "http://data.europa.eu/esco/occupation/4543bf7b-8ffb-4ade-88b9-58da34366f04",
+    "essential_skills": [
+      "apply company policies",
+      "develop financial statistics reports",
+      "carry out statistical forecasts",
+      "analyse business requirements",
+      "perform business analysis",
+      "plan ICT capacity",
+      "forecast workload",
+      "provide cost benefit analysis reports",
+      "perform resource planning",
+      "ensure adherence to organisational ICT standards",
+      "improve business processes"
+    ]
+  },
+  "ICT network architect": {
+    "uri": "http://data.europa.eu/esco/occupation/e0b544dd-b621-4126-a55e-054af25c6ea0",
+    "essential_skills": [
+      "design ICT hardware placement",
+      "use an application-specific interface",
+      "implement a firewall",
+      "implement ICT security policies",
+      "define technical requirements",
+      "assess ICT knowledge",
+      "use back-up and recovery tools",
+      "analyse network bandwidth requirements",
+      "forecast future ICT network needs",
+      "implement a virtual private network",
+      "develop creative ideas",
+      "maintain internet protocol configuration",
+      "design process",
+      "adjust ICT system capacity",
+      "design computer network",
+      "analyse business requirements",
+      "implement ICT network diagnostic tools",
+      "define ICT network design policies",
+      "maintain information network hardware",
+      "identify suppliers"
+    ]
+  },
+  "ethical hacker": {
+    "uri": "http://data.europa.eu/esco/occupation/76ef0a87-6afe-4560-b5d0-9a086abe45c5",
+    "essential_skills": [
+      "conduct ICT code review",
+      "execute social engineering tests",
+      "develop code exploits",
+      "manage system security",
+      "identify ICT system weaknesses",
+      "execute software tests",
+      "perform ICT security testing",
+      "identify ICT security risks",
+      "execute ICT audits",
+      "communicate with stakeholders",
+      "address problems critically",
+      "engage with stakeholders",
+      "analyse the context of an organisation",
+      "use scripting programming",
+      "implement ICT risk management",
+      "monitor system performance"
+    ]
+  },
+  "digital forensics expert": {
+    "uri": "http://data.europa.eu/esco/occupation/0c448a27-10ec-43ba-b880-d9938bade424",
+    "essential_skills": [
+      "perform forensic preservations of digital devices",
+      "identify ICT system weaknesses",
+      "identify ICT security risks",
+      "establish an ICT security prevention plan",
+      "gather data for forensic purposes",
+      "use scripting programming",
+      "present evidence",
+      "manage data for legal matters",
+      "manage IT security compliances",
+      "implement ICT network diagnostic tools",
+      "perform ICT security testing",
+      "apply reverse engineering",
+      "provide ICT consulting advice",
+      "secure sensitive customer's information",
+      "use software for data preservation",
+      "use technology for forensics",
+      "educate on data confidentiality",
+      "develop information security strategy"
+    ]
+  },
+  "cybersecurity risk manager": {
+    "uri": "http://data.europa.eu/esco/occupation/7754d570-9519-48c2-b1c9-8e165f8bca0f",
+    "essential_skills": [
+      "establish an ICT security prevention plan",
+      "communicate with stakeholders",
+      "manage system security",
+      "ensure adherence to organisational ICT standards",
+      "establish an Information Security Management System",
+      "engage with stakeholders",
+      "implement ICT risk management",
+      "advice on security risk management"
+    ]
+  },
+  "chief ICT security officer": {
+    "uri": "http://data.europa.eu/esco/occupation/276ba420-ef09-4a0e-b215-2c2e2f80ad28",
+    "essential_skills": [
+      "lead disaster recovery exercises",
+      "maintain plan for continuity of operations",
+      "communicate with stakeholders",
+      "manage IT security compliances",
+      "implement ICT security policies",
+      "advice on security risk management",
+      "manage system security",
+      "forecast organisational risks",
+      "engage with stakeholders",
+      "ensure compliance with legal requirements",
+      "implement corporate governance",
+      "establish an ICT security prevention plan",
+      "ensure adherence to organisational ICT standards",
+      "ensure cross-department cooperation",
+      "develop information security strategy",
+      "implement ICT risk management",
+      "educate on data confidentiality",
+      "establish an Information Security Management System",
+      "utilise decision support system",
+      "monitor developments in field of expertise",
+      "manage disaster recovery plans",
+      "monitor technology trends",
+      "ensure information privacy",
+      "identify ICT security risks",
+      "comply with legal regulations"
+    ]
+  },
+  "ICT security administrator": {
+    "uri": "http://data.europa.eu/esco/occupation/0464b062-cea6-4164-b10d-956c61956ae7",
+    "essential_skills": [
+      "interpret technical texts",
+      "ensure proper document management",
+      "identify ICT system weaknesses",
+      "maintain database security",
+      "perform ICT troubleshooting",
+      "maintain ICT identity management",
+      "apply company policies",
+      "solve ICT system problems",
+      "attend to ICT systems quality",
+      "manage ICT data architecture",
+      "manage IT security compliances"
+    ]
+  },
+  "embedded systems security engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/1c5a896a-e010-4217-a29a-c44db26e25da",
+    "essential_skills": [
+      "define technical requirements",
+      "develop software prototype",
+      "identify ICT security risks",
+      "identify ICT system weaknesses",
+      "execute software tests",
+      "use software design patterns",
+      "perform ICT security testing",
+      "analyse ICT system",
+      "keep up with the latest information systems solutions",
+      "monitor system performance",
+      "report test findings",
+      "interpret technical texts",
+      "create flowchart diagram",
+      "manage IT security compliances",
+      "provide ICT consulting advice",
+      "define security policies",
+      "develop ICT device driver",
+      "utilise computer-aided software engineering tools",
+      "use software libraries",
+      "perform risk analysis"
+    ]
+  },
+  "cyber incident responder": {
+    "uri": "http://data.europa.eu/esco/occupation/0ce5a9f4-e00a-4bbe-b255-3c63407167a4",
+    "essential_skills": [
+      "protect ICT devices",
+      "communicate with stakeholders",
+      "collect cyber defence data",
+      "engage with stakeholders",
+      "create incident reports",
+      "provide ICT consulting advice",
+      "handle cybersecurity incidents",
+      "cope with stress"
+    ]
+  },
+  "ICT resilience manager": {
+    "uri": "http://data.europa.eu/esco/occupation/a99b38bc-6e71-4bef-b127-0f2b5e357815",
+    "essential_skills": [
+      "develop contingency plans for emergencies",
+      "manage system security",
+      "perform ICT security testing",
+      "lead disaster recovery exercises",
+      "implement ICT recovery system",
+      "analyse the context of an organisation",
+      "analyse business processes",
+      "execute ICT audits",
+      "manage IT security compliances",
+      "implement ICT risk management",
+      "develop information security strategy",
+      "identify ICT security risks",
+      "comply with legal regulations",
+      "manage disaster recovery plans"
+    ]
+  },
+  "knowledge engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/812c217d-32b7-4f6a-9faf-993d3577ac7f",
+    "essential_skills": [
+      "manage database",
+      "use markup languages",
+      "use databases",
+      "use an application-specific interface",
+      "apply ICT systems theory",
+      "analyse business requirements",
+      "manage ICT semantic integration",
+      "assess ICT knowledge",
+      "create semantic trees",
+      "define technical requirements",
+      "manage business knowledge"
+    ]
+  },
+  "database developer": {
+    "uri": "http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d",
+    "essential_skills": [
+      "test ICT queries",
+      "use databases",
+      "use an application-specific interface",
+      "apply information security policies",
+      "write database documentation",
+      "interpret technical texts",
+      "estimate duration of work",
+      "report analysis results",
+      "create data models",
+      "identify customer requirements",
+      "collect customer feedback on applications",
+      "perform backups",
+      "balance database resources"
+    ]
+  },
+  "database administrator": {
+    "uri": "http://data.europa.eu/esco/occupation/8c57af09-719c-42b3-be40-6ed4946236cc",
+    "essential_skills": [
+      "maintain database security",
+      "manage database",
+      "define database physical structure",
+      "operate relational database management system",
+      "use an application-specific interface",
+      "maintain database performance",
+      "perform backups",
+      "use databases",
+      "use scripting programming",
+      "design database backup specifications",
+      "create data models",
+      "design database scheme",
+      "apply company policies",
+      "balance database resources",
+      "perform ICT troubleshooting",
+      "administer ICT system",
+      "interpret technical texts"
+    ]
+  },
+  "database integrator": {
+    "uri": "http://data.europa.eu/esco/occupation/3d190639-90f8-4402-b1b3-a104a17e0d67",
+    "essential_skills": [
+      "balance database resources",
+      "perform data cleansing",
+      "manage ICT legacy implication",
+      "execute integration testing",
+      "integrate ICT data",
+      "use interface description language",
+      "create database diagrams",
+      "verify formal ICT specifications",
+      "implement data warehousing techniques",
+      "manage data"
+    ]
+  },
+  "database designer": {
+    "uri": "http://data.europa.eu/esco/occupation/8d9ec84d-cf2d-4179-87bc-335cda54a427",
+    "essential_skills": [
+      "create software design",
+      "manage database",
+      "perform data analysis",
+      "migrate existing data",
+      "define technical requirements",
+      "write database documentation",
+      "design database scheme",
+      "create database diagrams",
+      "develop automated migration methods",
+      "apply ICT systems theory",
+      "analyse business requirements",
+      "use markup languages",
+      "create data sets",
+      "operate relational database management system",
+      "manage standards for data exchange",
+      "assess ICT knowledge"
+    ]
+  },
+  "data warehouse designer": {
+    "uri": "http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84",
+    "essential_skills": [
+      "manage database",
+      "manage standards for data exchange",
+      "use databases",
+      "apply ICT systems theory",
+      "write database documentation",
+      "operate relational database management system",
+      "analyse business requirements",
+      "migrate existing data",
+      "create data sets",
+      "create database diagrams",
+      "design database scheme",
+      "identify software for warehouse management",
+      "use markup languages",
+      "assess ICT knowledge",
+      "develop automated migration methods",
+      "create software design",
+      "define technical requirements"
+    ]
+  },
+  "ICT system administrator": {
+    "uri": "http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300",
+    "essential_skills": [
+      "solve ICT system problems",
+      "implement ICT security policies",
+      "use back-up and recovery tools",
+      "implement ICT recovery system",
+      "implement a firewall",
+      "implement a virtual private network",
+      "manage system security",
+      "migrate existing data",
+      "perform backups",
+      "integrate system components",
+      "interpret technical texts",
+      "support ICT system users",
+      "maintain ICT system",
+      "manage changes in ICT system",
+      "manage system testing",
+      "implement anti-virus software",
+      "apply ICT system usage policies",
+      "administer ICT system",
+      "apply system organisational policies",
+      "monitor system performance"
+    ]
+  },
+  "ICT network administrator": {
+    "uri": "http://data.europa.eu/esco/occupation/81480b40-a318-47f3-9b2c-56b69ed67d95",
+    "essential_skills": [
+      "analyse network bandwidth requirements",
+      "perform backups",
+      "define firewall rules",
+      "use back-up and recovery tools",
+      "manage ICT virtualisation environments",
+      "implement a firewall",
+      "apply ICT system usage policies",
+      "implement a virtual private network",
+      "integrate system components",
+      "implement ICT security policies",
+      "install electronic communication equipment",
+      "interpret technical texts",
+      "design computer network",
+      "forecast future ICT network needs",
+      "implement ICT network diagnostic tools",
+      "maintain internet protocol configuration",
+      "adjust ICT system capacity",
+      "manage email hosting service",
+      "implement anti-virus software"
+    ]
+  },
+  "system configurator": {
+    "uri": "http://data.europa.eu/esco/occupation/98c3d8f8-e3a8-49b7-9e58-236f25a6f6a0",
+    "essential_skills": [
+      "develop automated migration methods",
+      "integrate system components",
+      "replicate customer software issues",
+      "define technical requirements",
+      "collect customer feedback on applications",
+      "interpret technical texts",
+      "configure ICT system",
+      "create flowchart diagram",
+      "analyse software specifications",
+      "migrate existing data"
+    ]
+  },
+  "software architect": {
+    "uri": "http://data.europa.eu/esco/occupation/d0aa0792-4345-474b-9365-686cf4869d2e",
+    "essential_skills": [
+      "design process",
+      "use an application-specific interface",
+      "define software architecture",
+      "provide cost benefit analysis reports",
+      "oversee development of software",
+      "analyse software specifications",
+      "align software with system architectures",
+      "create software design",
+      "build business relationships",
+      "collect customer feedback on applications",
+      "create flowchart diagram",
+      "define technical requirements",
+      "analyse business requirements"
+    ]
+  },
+  "user interface developer": {
+    "uri": "http://data.europa.eu/esco/occupation/866c7813-2c03-47d7-9bdc-192cfbace57c",
+    "essential_skills": [
+      "develop software prototype",
+      "draw design sketches",
+      "analyse software specifications",
+      "use software libraries",
+      "use software design patterns",
+      "design user interface",
+      "use an application-specific interface",
+      "design graphics",
+      "use methodologies for user-centered design",
+      "interpret technical texts"
+    ]
+  },
+  "software developer": {
+    "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1",
+    "essential_skills": [
+      "define technical requirements",
+      "use an application-specific interface",
+      "develop software prototype",
+      "use technical drawing software",
+      "create flowchart diagram",
+      "perform scientific research",
+      "identify customer requirements",
+      "analyse software specifications",
+      "utilise computer-aided software engineering tools",
+      "manage engineering project",
+      "use software libraries",
+      "develop automated migration methods",
+      "debug software",
+      "use software design patterns",
+      "interpret technical requirements"
+    ]
+  },
+  "blockchain developer": {
+    "uri": "http://data.europa.eu/esco/occupation/24135b84-cbdd-4d42-9ed2-02fd982d15b2",
+    "essential_skills": [
+      "analyse decentralised applications",
+      "utilise computer-aided software engineering tools",
+      "explain distributed ledger technologies principles",
+      "implement smart contracts",
+      "recognise blockchain risks",
+      "design process for blockchain-based systems",
+      "evaluate blockchain architectures",
+      "recognise blockchain application areas",
+      "use software design patterns",
+      "develop blockchain innovative architectures",
+      "identify blockchain innovation opportunities",
+      "outline blockchain-based identity management",
+      "explain blockchain implications",
+      "use software libraries",
+      "interpret technical requirements",
+      "debug software"
+    ]
+  },
+  "cloud software developer": {
+    "uri": "http://data.europa.eu/esco/occupation/781a6350-e686-45b9-b075-e4c8d5a05ff7",
+    "essential_skills": [
+      "automate cloud tasks",
+      "design for organisational complexity",
+      "design database in the cloud",
+      "design cloud architecture",
+      "implement cloud security and compliance",
+      "manage cloud data and storage",
+      "develop with cloud services",
+      "define software architecture",
+      "design cloud networks",
+      "deploy cloud resource"
+    ]
+  },
+  "cloud DevOps engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/cc867bee-ab5c-427f-9244-f7a204d9574b",
+    "essential_skills": [
+      "implement ICT recovery system",
+      "manage cloud data and storage",
+      "automate cloud tasks",
+      "design for organisational complexity",
+      "manage disaster recovery plans",
+      "deploy cloud resource",
+      "plan migration to cloud",
+      "design database in the cloud",
+      "design cloud architecture",
+      "develop with cloud services",
+      "design cloud networks",
+      "implement cloud security and compliance",
+      "do cloud refactoring"
+    ]
+  },
+  "cloud engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/349ee6f6-c295-4c38-9b98-48765b55280e",
+    "essential_skills": [
+      "debug software",
+      "align software with system architectures",
+      "design for organisational complexity",
+      "interpret technical texts",
+      "develop with cloud services",
+      "solve ICT system problems",
+      "implement cloud security and compliance",
+      "design cloud networks",
+      "automate cloud tasks",
+      "analyse business requirements",
+      "design database in the cloud",
+      "plan migration to cloud",
+      "manage keys for data protection",
+      "design cloud architecture",
+      "manage cloud data and storage",
+      "analyse software specifications",
+      "do cloud refactoring",
+      "deploy cloud resource",
+      "develop software prototype",
+      "respond to incidents in cloud"
+    ]
+  },
+  "IoT developer": {
+    "uri": "http://data.europa.eu/esco/occupation/6ce5f7e3-a534-4aa2-ab23-255408ddb53a",
+    "essential_skills": [
+      "design information system",
+      "analyse big data",
+      "utilise machine learning",
+      "perform dimensionality reduction",
+      "use data processing techniques",
+      "develop ICT workflow"
+    ]
+  },
+  "cloud architect": {
+    "uri": "http://data.europa.eu/esco/occupation/2fb96c6c-8d0b-4ef0-b1ee-3e493305e4eb",
+    "essential_skills": [
+      "design cloud architecture",
+      "plan migration to cloud",
+      "deploy cloud resource",
+      "design cloud networks",
+      "collaborate with engineers"
+    ]
+  },
+  "software analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/04ba4d6c-957d-417f-bf63-5b9e015a9f86",
+    "essential_skills": [
+      "create data models",
+      "create software design",
+      "manage ICT legacy implication",
+      "define software architecture",
+      "develop documentation in accordance with legal requirements",
+      "develop software prototype",
+      "analyse business processes",
+      "interact with users to gather requirements",
+      "translate requirements into visual design",
+      "execute feasibility study",
+      "identify ICT user needs",
+      "design information system",
+      "define technical requirements"
+    ]
+  },
+  "data analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2",
+    "essential_skills": [
+      "collect ICT data",
+      "interpret current data",
+      "apply statistical analysis techniques",
+      "perform data mining",
+      "establish data processes",
+      "define data quality criteria",
+      "handle data samples",
+      "use databases",
+      "perform data cleansing",
+      "analyse big data",
+      "integrate ICT data",
+      "execute analytical mathematical calculations",
+      "manage data",
+      "implement data quality processes",
+      "normalise data",
+      "use data processing techniques"
+    ]
+  },
+  "user experience analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/faed411a-f920-4100-86a8-b877928b429c",
+    "essential_skills": [
+      "execute ICT user research activities",
+      "assess users' interaction with ICT applications",
+      "conduct quantitative research",
+      "use experience map",
+      "define technical requirements",
+      "report analysis results",
+      "create prototype of user experience solutions",
+      "conduct qualitative research",
+      "conduct research interview",
+      "analyse business requirements",
+      "measure customer feedback",
+      "measure software usability"
+    ]
+  },
+  "embedded system designer": {
+    "uri": "http://data.europa.eu/esco/occupation/10469d70-78a3-4650-9e29-d04de13c62c1",
+    "essential_skills": [
+      "analyse software specifications",
+      "provide ICT consulting advice",
+      "create software design",
+      "develop creative ideas",
+      "create flowchart diagram",
+      "interpret electronic design specifications",
+      "define technical requirements"
+    ]
+  },
+  "data engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/2079755f-d809-49e6-8037-4de6180e54c0",
+    "essential_skills": [
+      "perform dimensionality reduction",
+      "create data sets",
+      "use databases",
+      "manage ICT data architecture",
+      "design database in the cloud",
+      "implement data warehousing techniques",
+      "manage data",
+      "store digital data and systems",
+      "manage research data",
+      "develop data processing applications",
+      "manage quantitative data",
+      "process data",
+      "use data processing techniques",
+      "establish data processes"
+    ]
+  },
+  "ICT system architect": {
+    "uri": "http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae",
+    "essential_skills": [
+      "implement ICT security policies",
+      "acquire system component",
+      "create data models",
+      "design information system",
+      "use an application-specific interface",
+      "apply ICT systems theory",
+      "design enterprise architecture",
+      "analyse business requirements",
+      "assess ICT knowledge",
+      "use markup languages",
+      "define technical requirements",
+      "manage database",
+      "integrate system components",
+      "manage system testing",
+      "align software with system architectures"
+    ]
+  },
+  "blockchain architect": {
+    "uri": "http://data.europa.eu/esco/occupation/78faf623-2543-43a5-acb2-3c43a22d36e4",
+    "essential_skills": [
+      "develop blockchain technology",
+      "explain blockchain implications",
+      "create business process models",
+      "recognise blockchain application areas",
+      "analyse ICT system",
+      "design process for blockchain-based systems",
+      "implement cryptographic constructs",
+      "outline blockchain-based identity management",
+      "analyse blockchain use cases",
+      "evaluate blockchain architectures",
+      "define roadmap for blockchain in applications",
+      "interpret technical requirements",
+      "identify blockchain innovation opportunities",
+      "design information system",
+      "recognise blockchain risks",
+      "develop blockchain innovative architectures",
+      "define software architecture",
+      "explain distributed ledger technologies principles",
+      "define technical requirements"
+    ]
+  },
+  "computer scientist": {
+    "uri": "http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e",
+    "essential_skills": [
+      "interact professionally in research and professional environments",
+      "manage research data",
+      "speak different languages",
+      "synthesise research publications",
+      "integrate gender dimension in research",
+      "mentor individuals",
+      "write research proposals",
+      "demonstrate disciplinary expertise",
+      "manage findable accessible interoperable and reusable data",
+      "conduct literature research",
+      "draft scientific or academic papers and technical documentation",
+      "promote the participation of citizens in scientific and research activities",
+      "evaluate research activities",
+      "disseminate results to the scientific community",
+      "think abstractly",
+      "operate open source software",
+      "perform scientific research",
+      "conduct quantitative research",
+      "communicate with a non-scientific audience",
+      "conduct research across disciplines",
+      "apply statistical analysis techniques",
+      "conduct scholarly research",
+      "conduct research interview",
+      "apply research ethics and scientific integrity principles in research activities",
+      "manage personal professional development",
+      "publish academic research",
+      "define technology strategy",
+      "execute ICT user research activities",
+      "perform project management",
+      "manage open publications",
+      "promote open innovation in research",
+      "use an application-specific interface",
+      "conduct qualitative research",
+      "manage intellectual property rights",
+      "increase the impact of science on policy and society",
+      "write scientific publications",
+      "use back-up and recovery tools",
+      "develop professional network with researchers and scientists",
+      "promote the transfer of knowledge",
+      "apply reverse engineering",
+      "synthesise information",
+      "execute analytical mathematical calculations",
+      "apply for research funding"
+    ]
+  },
+  "data scientist": {
+    "uri": "http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30",
+    "essential_skills": [
+      "apply research ethics and scientific integrity principles in research activities",
+      "write scientific publications",
+      "interpret current data",
+      "use databases",
+      "manage intellectual property rights",
+      "manage data collection systems",
+      "normalise data",
+      "deliver visual presentation of data",
+      "handle data samples",
+      "manage findable accessible interoperable and reusable data",
+      "operate open source software",
+      "mentor individuals",
+      "demonstrate disciplinary expertise",
+      "execute analytical mathematical calculations",
+      "apply for research funding",
+      "design database scheme",
+      "implement data quality processes",
+      "promote open innovation in research",
+      "draft scientific or academic papers and technical documentation",
+      "integrate gender dimension in research",
+      "perform scientific research",
+      "promote the transfer of knowledge",
+      "speak different languages",
+      "synthesise information",
+      "develop data processing applications",
+      "evaluate research activities",
+      "manage open publications",
+      "interact professionally in research and professional environments",
+      "perform project management",
+      "disseminate results to the scientific community",
+      "publish academic research",
+      "think abstractly",
+      "use data processing techniques",
+      "perform data cleansing",
+      "report analysis results",
+      "promote the participation of citizens in scientific and research activities",
+      "communicate with a non-scientific audience",
+      "manage research data",
+      "collect ICT data",
+      "develop professional network with researchers and scientists",
+      "increase the impact of science on policy and society",
+      "conduct research across disciplines",
+      "build recommender systems",
+      "establish data processes",
+      "manage personal professional development"
+    ]
+  },
+  "ICT research consultant": {
+    "uri": "http://data.europa.eu/esco/occupation/6e92d4b5-3167-4166-802f-da7753951a31",
+    "essential_skills": [
+      "evaluate research activities",
+      "integrate gender dimension in research",
+      "provide user documentation",
+      "speak different languages",
+      "synthesise information",
+      "demonstrate disciplinary expertise",
+      "operate open source software",
+      "apply for research funding",
+      "perform scientific research",
+      "conduct literature research",
+      "apply research ethics and scientific integrity principles in research activities",
+      "consult with business clients",
+      "develop software prototype",
+      "disseminate results to the scientific community",
+      "promote open innovation in research",
+      "execute ICT user research activities",
+      "manage open publications",
+      "plan research process",
+      "manage findable accessible interoperable and reusable data",
+      "create prototype of user experience solutions",
+      "think abstractly",
+      "draft scientific or academic papers and technical documentation",
+      "write scientific publications",
+      "manage research data",
+      "conduct qualitative research",
+      "interact professionally in research and professional environments",
+      "promote the transfer of knowledge",
+      "interact with users to gather requirements",
+      "promote the participation of citizens in scientific and research activities",
+      "mentor individuals",
+      "manage intellectual property rights",
+      "apply reverse engineering",
+      "apply statistical analysis techniques",
+      "develop professional network with researchers and scientists",
+      "innovate in ICT",
+      "use methodologies for user-centered design",
+      "communicate with a non-scientific audience",
+      "increase the impact of science on policy and society",
+      "execute analytical mathematical calculations",
+      "perform project management",
+      "publish academic research",
+      "manage personal professional development",
+      "conduct research interview",
+      "conduct quantitative research",
+      "conduct research across disciplines",
+      "conduct scholarly research"
+    ]
+  },
+  "ICT system developer": {
+    "uri": "http://data.europa.eu/esco/occupation/a7c1d23d-aeca-4bee-9a08-5993ed98b135",
+    "essential_skills": [
+      "develop automated migration methods",
+      "solve ICT system problems",
+      "migrate existing data",
+      "use software design patterns",
+      "develop software prototype",
+      "analyse software specifications",
+      "debug software",
+      "create flowchart diagram",
+      "interpret technical texts",
+      "collect customer feedback on applications",
+      "use software libraries",
+      "use an application-specific interface",
+      "keep up with the latest information systems solutions"
+    ]
+  },
+  "green ICT consultant": {
+    "uri": "http://data.europa.eu/esco/occupation/22987b58-dbfa-4ecd-ae3f-82dd209255f6",
+    "essential_skills": [
+      "promote environmental awareness",
+      "apply business acumen",
+      "optimise choice of ICT solution",
+      "ensure compliance with environmental legislation",
+      "consult with business clients",
+      "report on environmental issues",
+      "provide ICT consulting advice",
+      "manage environmental impact of operations",
+      "create project specifications"
+    ]
+  },
+  "ICT business analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0",
+    "essential_skills": [
+      "implement strategic planning",
+      "define technical requirements",
+      "apply change management",
+      "provide cost benefit analysis reports",
+      "analyse business processes",
+      "identify legal requirements",
+      "translate requirements into visual design",
+      "propose ICT solutions to business problems",
+      "analyse the context of an organisation",
+      "create business process models",
+      "analyse business requirements",
+      "interact with users to gather requirements",
+      "identify customer requirements"
+    ]
+  },
+  "IT auditor": {
+    "uri": "http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d",
+    "essential_skills": [
+      "execute ICT audits",
+      "improve business processes",
+      "analyse ICT system",
+      "perform quality audits",
+      "prepare financial auditing reports",
+      "perform ICT security testing",
+      "develop audit plan",
+      "ensure adherence to organisational ICT standards"
+    ]
+  },
+  "computer vision engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/1c5a45b9-440e-4726-b565-16a952abd341",
+    "essential_skills": [
+      "normalise data",
+      "develop software prototype",
+      "deliver visual presentation of data",
+      "report analysis results",
+      "perform dimensionality reduction",
+      "utilise computer-aided software engineering tools",
+      "implement data quality processes",
+      "define technical requirements",
+      "develop computer vision system",
+      "apply statistical analysis techniques",
+      "execute analytical mathematical calculations",
+      "interpret current data",
+      "perform data cleansing",
+      "use software libraries",
+      "handle data samples",
+      "develop data processing applications",
+      "establish data processes",
+      "manage data collection systems",
+      "conduct literature research"
+    ]
+  },
+  "ICT system analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/a6a0b60f-08da-4faa-bf54-942987efb471",
+    "essential_skills": [
+      "identify ICT system weaknesses",
+      "define technical requirements",
+      "solve ICT system problems",
+      "manage ICT legacy implication",
+      "execute feasibility study",
+      "use an application-specific interface",
+      "perform ICT security testing",
+      "analyse the context of an organisation",
+      "design information system",
+      "interact with users to gather requirements",
+      "analyse business processes",
+      "create data models",
+      "analyse ICT system",
+      "manage system testing",
+      "analyse software specifications",
+      "apply statistical analysis techniques",
+      "identify customer requirements",
+      "monitor system performance"
+    ]
+  },
+  "ICT system integration consultant": {
+    "uri": "http://data.europa.eu/esco/occupation/bd9d395a-d587-45c6-8d72-ceef226df9e1",
+    "essential_skills": [
+      "integrate ICT data",
+      "optimise choice of ICT solution",
+      "consult with business clients",
+      "verify formal ICT specifications",
+      "ensure proper document management",
+      "monitor technology trends",
+      "use scripting programming",
+      "attend to ICT systems quality",
+      "provide ICT consulting advice",
+      "apply information security policies",
+      "manage changes in ICT system",
+      "keep up with the latest information systems solutions",
+      "define integration strategy",
+      "integrate system components",
+      "define technical requirements",
+      "monitor system performance"
+    ]
+  },
+  "enterprise architect": {
+    "uri": "http://data.europa.eu/esco/occupation/2bef94db-0088-4507-982a-2ca717529adb",
+    "essential_skills": [
+      "keep up with the latest information systems solutions",
+      "design information system",
+      "manage ICT data architecture",
+      "apply ICT system usage policies",
+      "collect customer feedback on applications",
+      "use an application-specific interface",
+      "identify processes for re-engineering",
+      "design enterprise architecture",
+      "implement ICT security policies",
+      "align software with system architectures",
+      "review development process of an organisation",
+      "provide ICT consulting advice",
+      "perform project management",
+      "perform risk analysis",
+      "execute feasibility study",
+      "define software architecture"
+    ]
+  },
+  "artificial intelligence engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/35553663-deab-4d9a-bf22-15c1625d28e8",
+    "essential_skills": [
+      "analyse big data",
+      "create data sets",
+      "define technical requirements",
+      "deliver visual presentation of data",
+      "use data processing techniques",
+      "apply ICT systems theory",
+      "analyse business requirements",
+      "develop creative ideas",
+      "develop statistical software",
+      "design process",
+      "creatively use digital technologies"
+    ]
+  },
+  "integration engineer": {
+    "uri": "http://data.europa.eu/esco/occupation/07e60525-1aad-4099-aaf3-2c7014c92212",
+    "essential_skills": [
+      "deploy ICT systems",
+      "define technology strategy",
+      "use scripting programming",
+      "integrate system components",
+      "design component interfaces",
+      "apply company policies",
+      "apply ICT system usage policies",
+      "define integration strategy",
+      "analyse network bandwidth requirements"
+    ]
+  },
+  "ICT business analysis manager": {
+    "uri": "http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f",
+    "essential_skills": [
+      "make strategic business decisions",
+      "implement strategic planning",
+      "manage ICT project",
+      "track key performance indicators",
+      "perform business analysis",
+      "coordinate technological activities",
+      "provide cost benefit analysis reports",
+      "create business process models",
+      "define technology strategy",
+      "propose ICT solutions to business problems",
+      "define technical requirements",
+      "design process",
+      "provide ICT consulting advice",
+      "improve business processes",
+      "write work-related reports",
+      "analyse business requirements"
+    ]
+  },
+  "ICT consultant": {
+    "uri": "http://data.europa.eu/esco/occupation/b1c80369-067e-4041-84c8-dbe65640a5d8",
+    "essential_skills": [
+      "analyse software specifications",
+      "manage changes in ICT system",
+      "identify technological needs",
+      "identify customer requirements",
+      "keep up with the latest information systems solutions",
+      "manage contracts",
+      "optimise choice of ICT solution",
+      "provide user documentation",
+      "verify formal ICT specifications",
+      "solve ICT system problems",
+      "provide ICT consulting advice",
+      "analyse ICT system",
+      "manage standard enterprise resource planning system",
+      "manage ICT project",
+      "define technical requirements",
+      "monitor system performance",
+      "create project specifications"
+    ]
+  },
+  "user interface designer": {
+    "uri": "http://data.europa.eu/esco/occupation/96e20037-0a25-4bf6-a25e-808d1605d890",
+    "essential_skills": [
+      "design graphics",
+      "translate requirements into visual design",
+      "create website wireframe",
+      "assess users' interaction with ICT applications",
+      "define technical requirements",
+      "use an application-specific interface",
+      "test system accessibility for users with special needs",
+      "use markup languages",
+      "design process",
+      "design user interface",
+      "interact with users to gather requirements",
+      "use methodologies for user-centered design",
+      "develop creative ideas",
+      "build business relationships",
+      "manage online content",
+      "draw design sketches"
+    ]
+  },
+  "digital games developer": {
+    "uri": "http://data.europa.eu/esco/occupation/9ebaf3f0-0be0-47b7-b2b1-b3b04130fa81",
+    "essential_skills": [
+      "execute analytical mathematical calculations",
+      "debug software",
+      "apply 3D imaging techniques",
+      "render 3D images",
+      "use software libraries",
+      "interpret technical texts",
+      "develop digital content",
+      "develop software prototype",
+      "analyse software specifications",
+      "use software design patterns",
+      "utilise computer-aided software engineering tools"
+    ]
+  },
+  "web content manager": {
+    "uri": "http://data.europa.eu/esco/occupation/a74f6c51-37e5-423e-aa5b-044e98663027",
+    "essential_skills": [
+      "identify customer requirements",
+      "provide written content",
+      "ensure compliance with legal requirements",
+      "use content management system software",
+      "integrate content into output media",
+      "compile content",
+      "conduct search engine optimisation",
+      "ensure compliance with company regulations",
+      "apply tools for content development",
+      "utilise content types",
+      "identify legal requirements",
+      "create content title",
+      "comply with legal regulations",
+      "develop digital content",
+      "manage online content",
+      "translate requirement concepts into content",
+      "manage content metadata",
+      "provide multimedia content",
+      "conduct content quality assurance",
+      "interpret technical texts",
+      "use markup languages",
+      "translate requirements into visual design"
+    ]
+  },
+  "search engine optimisation expert": {
+    "uri": "http://data.europa.eu/esco/occupation/092fdeeb-a76f-4ed2-b248-90fd6eaaffef",
+    "essential_skills": [
+      "conduct search engine optimisation",
+      "use customer relationship management software",
+      "provide written content",
+      "enhance website visibility",
+      "apply social media marketing",
+      "perform online data analysis",
+      "develop digital content",
+      "integrate content into output media",
+      "manage content development projects"
+    ]
+  },
+  "web developer": {
+    "uri": "http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d",
+    "essential_skills": [
+      "use software design patterns",
+      "debug software",
+      "develop digital content",
+      "use e-services",
+      "interpret technical texts",
+      "use an application-specific interface",
+      "use software libraries",
+      "create flowchart diagram",
+      "implement front-end website design",
+      "analyse software specifications",
+      "develop software prototype",
+      "collect customer feedback on applications",
+      "translate requirements into visual design",
+      "use markup languages"
+    ]
+  },
+  "ICT auditor manager": {
+    "uri": "http://data.europa.eu/esco/occupation/76a1a76c-b014-4600-8901-56cb936de7ed",
+    "essential_skills": [
+      "manage IT security compliances",
+      "execute ICT audits",
+      "ensure adherence to organisational ICT standards",
+      "develop audit plan",
+      "identify legal requirements",
+      "develop ICT workflow",
+      "monitor technology trends",
+      "prepare financial auditing reports",
+      "perform contract compliance audits",
+      "manage standard enterprise resource planning system",
+      "ensure compliance with legal requirements",
+      "build business relationships",
+      "implement ICT risk management"
+    ]
+  },
+  "ICT disaster recovery analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/102e75c8-3b47-4964-9b47-30a980aed25c",
+    "essential_skills": [
+      "define security policies",
+      "identify ICT security risks",
+      "develop information security strategy",
+      "manage IT security compliances",
+      "conduct impact evaluation of ICT processes on business",
+      "build business relationships",
+      "apply company policies",
+      "manage disaster recovery plans",
+      "report analysis results",
+      "manage system security",
+      "perform backups",
+      "maintain plan for continuity of operations",
+      "optimise choice of ICT solution",
+      "protect ICT devices",
+      "implement ICT recovery system"
+    ]
+  },
+  "ICT quality assurance manager": {
+    "uri": "http://data.europa.eu/esco/occupation/a28dff76-74df-46ee-929f-d1fffbb63cd7",
+    "essential_skills": [
+      "attend to ICT systems quality",
+      "execute software tests",
+      "attend to detail in preparation for audits",
+      "oversee quality control",
+      "set quality assurance objectives",
+      "implement strategic planning",
+      "provide software testing documentation",
+      "perform quality audits",
+      "comply with legal regulations"
+    ]
+  },
+  "data quality specialist": {
+    "uri": "http://data.europa.eu/esco/occupation/7086d0ca-1e77-4690-89c9-7ed1a0478fa3",
+    "essential_skills": [
+      "establish data processes",
+      "manage database",
+      "perform data cleansing",
+      "process data",
+      "utilise regular expressions",
+      "handle data samples",
+      "design database scheme",
+      "manage standards for data exchange",
+      "report analysis results",
+      "address problems critically",
+      "use data processing techniques",
+      "define data quality criteria",
+      "implement data quality processes",
+      "manage data",
+      "normalise data"
+    ]
+  },
+  "software tester": {
+    "uri": "http://data.europa.eu/esco/occupation/106f79e4-6264-45f1-9e7a-297435cd684b",
+    "essential_skills": [
+      "execute software tests",
+      "report test findings",
+      "perform software unit testing",
+      "address problems critically",
+      "provide software testing documentation",
+      "replicate customer software issues"
+    ]
+  },
+  "ICT usability tester": {
+    "uri": "http://data.europa.eu/esco/occupation/5f50290d-f520-4a69-85c7-1390d2a4a8b6",
+    "essential_skills": [
+      "execute ICT user research activities",
+      "report test findings",
+      "address problems critically",
+      "replicate customer software issues",
+      "test for behavioural patterns",
+      "use experience map",
+      "measure software usability",
+      "provide software testing documentation",
+      "assess users' interaction with ICT applications",
+      "create website wireframe",
+      "execute software tests",
+      "test for emotional patterns",
+      "conduct research interview"
+    ]
+  },
+  "digital games tester": {
+    "uri": "http://data.europa.eu/esco/occupation/33e4f026-a823-4ffc-99e4-60d3fe597a1e",
+    "essential_skills": [
+      "execute software tests",
+      "report test findings",
+      "address problems critically",
+      "replicate customer software issues",
+      "provide software testing documentation"
+    ]
+  },
+  "ICT system tester": {
+    "uri": "http://data.europa.eu/esco/occupation/52d5edc9-7902-4cd3-8b06-6bd77c98d440",
+    "essential_skills": [
+      "manage system testing",
+      "replicate customer software issues",
+      "apply ICT systems theory",
+      "provide software testing documentation",
+      "perform ICT security testing",
+      "report test findings",
+      "identify ICT system weaknesses",
+      "execute software tests",
+      "address problems critically"
+    ]
+  },
+  "ICT integration tester": {
+    "uri": "http://data.europa.eu/esco/occupation/731f38f1-b08f-4dd5-a25e-f8627c038273",
+    "essential_skills": [
+      "use an application-specific interface",
+      "report test findings",
+      "integrate system components",
+      "replicate customer software issues",
+      "address problems critically",
+      "execute integration testing",
+      "manage system testing",
+      "execute software tests",
+      "provide software testing documentation"
+    ]
+  },
+  "ICT accessibility tester": {
+    "uri": "http://data.europa.eu/esco/occupation/50af07f0-7a75-424e-a66d-5a9deea10f4c",
+    "essential_skills": [
+      "use an application-specific interface",
+      "test for behavioural patterns",
+      "address problems critically",
+      "replicate customer software issues",
+      "test system accessibility for users with special needs",
+      "measure software usability",
+      "provide software testing documentation",
+      "execute software tests",
+      "report test findings",
+      "assess users' interaction with ICT applications",
+      "execute ICT user research activities",
+      "test for emotional patterns",
+      "use experience map",
+      "conduct research interview"
+    ]
+  },
+  "ICT test analyst": {
+    "uri": "http://data.europa.eu/esco/occupation/0ab5c12c-c1c1-4772-8345-aa287d0e391d",
+    "essential_skills": [
+      "provide software testing documentation",
+      "plan software testing",
+      "replicate customer software issues",
+      "execute software tests",
+      "address problems critically",
+      "set quality assurance objectives",
+      "develop ICT test suite",
+      "report test findings"
+    ]
+  },
+  "ICT change and configuration manager": {
+    "uri": "http://data.europa.eu/esco/occupation/3b1ea27c-781c-41eb-821f-214285260dd2",
+    "essential_skills": [
+      "deploy ICT systems",
+      "train employees",
+      "manage ICT virtualisation environments",
+      "manage changes in ICT system",
+      "manage software releases",
+      "apply change management",
+      "use scripting programming",
+      "integrate system components",
+      "build business relationships",
+      "develop automated migration methods",
+      "perform project management",
+      "administer ICT system"
+    ]
+  },
+  "cloud identity manager": {
+    "uri": "http://data.europa.eu/esco/occupation/cc325a8f-702e-4bf0-893f-5b5d456475ad",
+    "essential_skills": [
+      "manage digital identity",
+      "adhere to organisational guidelines",
+      "follow work procedures",
+      "follow company standards",
+      "implement cloud security and compliance",
+      "liaise with managers",
+      "maintain ICT identity management",
+      "automate cloud tasks",
+      "manage cloud data and storage",
+      "protect ICT devices",
+      "deploy cloud resource",
+      "design for organisational complexity"
+    ]
+  },
+  "numerical tool and process control programmer": {
+    "uri": "http://data.europa.eu/esco/occupation/6e5ceba0-df96-465f-adb4-2e06ae715d43",
+    "essential_skills": [
+      "ensure equipment availability",
+      "program a CNC controller",
+      "use CAD software",
+      "use measurement instruments",
+      "read standard blueprints",
+      "apply control process statistical methods",
+      "set up the controller of a machine",
+      "troubleshoot"
+    ]
+  },
+  "industrial mobile devices software developer": {
+    "uri": "http://data.europa.eu/esco/occupation/bb6198c4-1d3e-40b9-9cc4-ad2dd9d7c74b",
+    "essential_skills": [
+      "use software design patterns",
+      "develop software prototype",
+      "use an application-specific interface",
+      "debug software",
+      "create flowchart diagram",
+      "design application interfaces",
+      "use software libraries",
+      "interpret technical texts",
+      "utilise computer-aided software engineering tools",
+      "analyse software specifications",
+      "use different communication channels"
+    ]
+  },
+  "ICT application configurator": {
+    "uri": "http://data.europa.eu/esco/occupation/456ed487-02f2-45c9-9213-d0fd8e9a069d",
+    "essential_skills": [
+      "develop software prototype",
+      "integrate ICT data",
+      "migrate existing data",
+      "collect customer feedback on applications",
+      "create flowchart diagram",
+      "analyse software specifications",
+      "use software libraries",
+      "debug software",
+      "integrate system components",
+      "develop automated migration methods",
+      "use software design patterns",
+      "build business relationships"
+    ]
+  },
+  "ICT application developer": {
+    "uri": "http://data.europa.eu/esco/occupation/bd272aee-adc9-4a06-a15c-a73b4b4a46a7",
+    "essential_skills": [
+      "develop software prototype",
+      "debug software",
+      "use software libraries",
+      "interpret technical texts",
+      "utilise computer-aided software engineering tools",
+      "create flowchart diagram",
+      "analyse software specifications",
+      "develop automated migration methods",
+      "use software design patterns",
+      "use an application-specific interface",
+      "propose ICT solutions to business problems",
+      "manage business knowledge",
+      "identify customer requirements"
+    ]
+  },
+  "mobile application developer": {
+    "uri": "http://data.europa.eu/esco/occupation/2ed56c3f-61d6-4f7e-9ef8-8849eb102e4c",
+    "essential_skills": [
+      "develop software prototype",
+      "debug software",
+      "use software design patterns",
+      "develop automated migration methods",
+      "collect customer feedback on applications",
+      "interpret technical texts",
+      "utilise computer-aided software engineering tools",
+      "analyse software specifications",
+      "use software libraries",
+      "use an application-specific interface",
+      "create flowchart diagram",
+      "migrate existing data"
+    ]
+  },
+  "embedded systems software developer": {
+    "uri": "http://data.europa.eu/esco/occupation/57af9090-55b4-4911-b2d0-86db01c00b02",
+    "essential_skills": [
+      "use software design patterns",
+      "create flowchart diagram",
+      "debug software",
+      "interpret technical texts",
+      "develop ICT device driver",
+      "utilise computer-aided software engineering tools",
+      "analyse software specifications",
+      "develop software prototype",
+      "use software libraries"
+    ]
+  }
+}
